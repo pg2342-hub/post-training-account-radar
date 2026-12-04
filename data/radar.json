@@ -1,20 +1,20 @@
 {
  "generated": "2026-12-04",
  "counts": {
-  "companies_checked": 381,
-  "with_public_job_board": 130,
-  "with_any_signal": 87,
-  "hiring_to_post_train": 23,
-  "briefed": 30,
+  "companies_checked": 375,
+  "with_public_job_board": 124,
+  "with_any_signal": 81,
+  "hiring_to_post_train": 10,
+  "briefed": 26,
   "briefs_dropped": 0
  },
  "brief_usage": {
-  "input": 14871,
-  "output": 17609,
-  "cache_read": 27057,
-  "cache_write": 933,
-  "batch_id": "msgbatch_01R2mnbFzEUpM9WuD37esr9S",
-  "cost_usd": 0.2109,
+  "input": 10601,
+  "output": 13379,
+  "cache_read": 25325,
+  "cache_write": 1013,
+  "batch_id": "msgbatch_01Wy5ZN6HFokmfnZeRw9u6oP",
+  "cost_usd": 0.1601,
   "model": "claude-opus-5-5"
  },
  "accounts": [
@@ -29,35 +29,35 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "Build benchmark leaderboards, results visualizations, and A/B testing integrations that connect evaluation results and user feedback to model comparisons, rollout decisions, and product improvements.\n\n",
+     "quote": "Build benchmark leaderboards, results visualizations, and A/B testing integrations that connect evaluation results and user feedback to model comparisons, rollout decisions, and product improvements.\n",
      "match": "user feedback",
      "role": "Member of Technical Staff, Machine Learning Evaluation Platform",
      "url": "https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af",
      "posted": "2026-11-30"
     },
     "post_training": {
-     "quote": "Member of Product Staff, Foundation Models & Post-Training",
+     "quote": "ember of Product Staff, Foundation Models & Post-Training",
      "match": "Post-Training",
      "role": "Member of Product Staff, Foundation Models & Post-Training",
      "url": "https://jobs.ashbyhq.com/Abridge/5b66aac3-cb7a-4bbc-a28c-9fb38cf16656",
      "posted": "2026-11-13"
     },
     "evals": {
-     "quote": "We have offices located in San Francisco, New York, and Pittsburgh.\n\n\nTHE ROLE\n\nAs a Software Engineer on Eval Platform, you'll build the systems that every product and AI team at Abridge relies on to measure AI quality, understan...",
+     "quote": "As a Software Engineer on Eval Platform, you'll build the systems that every product and AI team at Abridge relies on to measure AI quality, understand regressions, run experiments, and confidently ship changes to production.\n",
      "match": "Eval",
      "role": "Member of Technical Staff, Machine Learning Evaluation Platform",
      "url": "https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af",
      "posted": "2026-11-30"
     },
     "agent_product": {
-     "quote": "Build reusable frameworks, APIs, SDKs, and portal tooling that give product teams a consistent path from prototype to production, with shared patterns for context, tool use, and structured outputs.\n\n",
+     "quote": "Build reusable frameworks, APIs, SDKs, and portal tooling that give product teams a consistent path from prototype to production, with shared patterns for context, tool use, and structured outputs.\n",
      "match": "tool use",
      "role": "Member of Technical Staff, Machine Learning Agent Platform",
      "url": "https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca",
      "posted": "2026-11-30"
     },
     "open_models": {
-     "quote": "You have managed a portfolio spanning frontier APIs, open-source models, and in-house models.\n\n",
+     "quote": "You have managed a portfolio spanning frontier APIs, open-source models, and in-house models.\n",
      "match": "open-source models",
      "role": "Member of Product Staff, Foundation Models & Post-Training",
      "url": "https://jobs.ashbyhq.com/Abridge/5b66aac3-cb7a-4bbc-a28c-9fb38cf16656",
@@ -101,13 +101,13 @@
     "post_training_count": 0
    },
    "score": 100,
-   "evidence_key": "7788111b2da0",
+   "evidence_key": "755990b859a2",
    "brief": {
     "fit": "strong",
-    "what_they_would_train": "How their clinical documentation models turn encounters into accurate notes, improved from evaluation results and clinician user feedback.",
-    "why_now": "In November they opened a Foundation Models & Post-Training product role covering open-source and in-house models. They are also building an eval platform that links user feedback to model comparisons and rollout decisions.",
-    "champion_role": "Member of Product Staff, Foundation Models & Post-Training",
-    "first_question": "As you staff post-training, do you plan to build the pipeline from eval results and user feedback to retrained models yourselves, or bring in tooling?",
+    "what_they_would_train": "How their models draft clinical documentation, improved from evaluation results and user feedback across frontier, open-source and in-house models.",
+    "why_now": "In November 2026 they posted a Foundation Models & Post-Training product role and an eval platform role tying user feedback to model comparisons and rollout decisions. That is the input a post-training loop needs.",
+    "champion_role": "Head of Foundation Models & Post-Training (inferred; the evidence names no reporting line)",
+    "first_question": "When eval results and user feedback show a regression, who turns that data into a retrained model, and would you build that pipeline in-house?",
     "evidence_ids": [
      "post_training",
      "open_models",
@@ -156,10 +156,10 @@
      "posted": "2026-11-25"
     },
     "post_training": {
-     "quote": "NLP, Deep learning, Bayesian methods, Reinforcement learning, clustering Strong stats or math background Visualization, data skills, SQL, matplotlib, etc",
-     "match": "Reinforcement learning",
-     "role": "Senior Machine Learning Scientist",
-     "url": "https://job-boards.greenhouse.io/intercom/jobs/7372016",
+     "quote": "...s, to cutting-edge unsupervised clustering algorithms, novel applications of transformer neural networks and fine-tuned LLMs...",
+     "match": "fine-tuned LLMs",
+     "role": "Senior ML Science Manager",
+     "url": "https://job-boards.greenhouse.io/intercom/jobs/7411373",
      "posted": "2026-11-20"
     }
    },
@@ -270,19 +270,19 @@
     "post_training_count": 0
    },
    "score": 100,
-   "evidence_key": "2ad177655a9d",
+   "evidence_key": "9dbb52fa45b8",
    "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How Fin resolves customer conversations across service, sales and ecommerce, learning from deployment feedback and eval results.",
-    "why_now": "In late November 2026 they posted three Senior Machine Learning Scientist roles listing reinforcement learning, an AI Models Infrastructure manager, and infrastructure engineers doing model integrations in vLLM.",
-    "champion_role": "Senior ML Science Manager",
-    "first_question": "When Fin's evals or A/B tests flag a failure, how does that correction reach model weights today, and who builds that pipeline?",
+    "fit": "possible",
+    "what_they_would_train": "How Fin, their AI customer agent, resolves support conversations across service, sales and ecommerce, learning from customer feedback loops.",
+    "why_now": "Postings from late November 2026 add three Senior ML Scientists and an AI Models Infrastructure manager, plus engineers doing vLLM model integrations. Evals and A/B tests already decide what ships.",
+    "champion_role": "Senior ML Science Manager (inferred; no reporting line in the evidence, possibly reporting into the AI Group leadership)",
+    "first_question": "When Fin gets an answer wrong and a customer corrects it, how does that correction reach the model today, and who would build that pipeline?",
     "evidence_ids": [
      "agent_product",
-     "open_models",
      "evals",
-     "feedback_loop",
-     "post_training"
+     "open_models",
+     "post_training",
+     "feedback_loop"
     ]
    }
   },
@@ -302,35 +302,35 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Exposure to building or prompting AI agents/workflows (not just using chat interfaces).\n\n",
+     "quote": "Exposure to building or prompting AI agents/workflows (not just using chat interfaces).\n",
      "match": "AI agents",
      "role": "Data Analyst ",
      "url": "https://jobs.ashbyhq.com/outset/d9cbcdd3-bbc7-48dd-84c2-7edc632b5fd1",
      "posted": "2026-10-23"
     },
     "feedback_loop": {
-     "quote": "...the product reflects both.\n\nNewer parts of the product, Simulations especially, are being actively shaped by customer feedback and competitive dynamics...",
+     "quote": "Newer parts of the product, Simulations especially, are being actively shaped by customer feedback and competitive dynamics",
      "match": "customer feedback",
      "role": "Product Designer",
      "url": "https://jobs.ashbyhq.com/outset/1471f59b-a542-4e59-a215-e038c29f12aa",
      "posted": "2026-10-23"
     },
     "post_training": {
-     "quote": "Working understanding of machine learning, including how transformer-based language models behave, how model APIs are used, and what fine-tuning involves.\n\n",
-     "match": "fine-tuning",
+     "quote": "Experience fine-tuning open-weight language models on multi-GPU hardware.\n",
+     "match": "fine-tuning open-weight language models",
      "role": "Research Engineer",
      "url": "https://jobs.ashbyhq.com/outset/f27ab616-7298-45cc-96a3-8161f356deea",
      "posted": "2026-10-22"
     },
     "evals": {
-     "quote": "Hands-on experience engineering large language model systems: prompt pipelines, evaluation harnesses, embedding computation, agentic systems, and/or fine-tuning infrastructure.\n\n",
+     "quote": "Hands-on experience engineering large language model systems: prompt pipelines, evaluation harnesses, embedding computation, agentic systems, and/or fine-tuning infrastructure.\n",
      "match": "evaluation harness",
      "role": "Research Engineer",
      "url": "https://jobs.ashbyhq.com/outset/f27ab616-7298-45cc-96a3-8161f356deea",
      "posted": "2026-10-22"
     },
     "open_models": {
-     "quote": "Experience serving open-weight models with an inference framework such as vLLM or SGLang, including batched inference and prefix caching for many requests that share a common prompt.\n\n",
+     "quote": "Experience serving open-weight models with an inference framework such as vLLM or SGLang, including batched inference and prefix caching for many requests that share a common prompt.\n",
      "match": "open-weight models",
      "role": "Research Engineer",
      "url": "https://jobs.ashbyhq.com/outset/f27ab616-7298-45cc-96a3-8161f356deea",
@@ -362,324 +362,18 @@
    "open_roles": 30,
    "hf": null,
    "score": 100,
-   "evidence_key": "8567aadcf29a",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How the open-weight models behind Simulations and AI-run interviews respond, improved from customer feedback and eval harness results.",
-    "why_now": "Research Engineer and Research Scientist roles posted 2026-10-22 ask for eval harnesses, fine-tuning infrastructure and vLLM/SGLang serving of open-weight models. Simulations is being actively shaped by customer feedback.",
-    "champion_role": "Head of Research (likely hiring manager for the Research Engineer and Research Scientist roles)",
-    "first_question": "Is your new research team expected to build its own fine-tuning pipeline for the open-weight models you serve, or adopt existing tooling?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "open_models",
-     "feedback_loop",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Perplexity",
-   "website": "perplexity.ai",
-   "note": "answer engine",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "perplexity"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "The Agent Engine team designs and builds powerful agentic experiences including Perplexity Computer https://www.perplexity.ai/computer, the Comet ecosystem, our Agent API, and more",
-     "match": "agentic",
-     "role": "Engineering Manager (Agent Engine)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
-     "posted": "2026-11-30"
-    },
-    "feedback_loop": {
-     "quote": "...nity to define major parts of our technical agenda across multi-agent orchestration, reinforcement learning, continual learning, systems, and frontier evaluations.\n\nStrong research and/or engineering chops are essential, along wit...",
-     "match": "continual learning",
-     "role": "Research Site Lead (London)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670",
-     "posted": "2026-12-02"
-    },
-    "post_training": {
-     "quote": "...s comes with the opportunity to define major parts of our technical agenda across multi-agent orchestration, reinforcement learning, continual learning, systems, and frontier evaluations.\n\nStrong research and/or engineering chops...",
-     "match": "reinforcement learning",
-     "role": "Research Site Lead (London)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670",
-     "posted": "2026-12-02"
-    },
-    "evals": {
-     "quote": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
-     "match": "Evals",
-     "role": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/f3814af2-55a3-49a5-b0cb-67199a2a45fb",
-     "posted": "2026-10-19"
-    },
-    "open_models": {
-     "quote": "Experience with mid-training, post-training, or reinforcement learning for frontier or open-source models, along with a strong understanding of model strengths and limitations across reasoning, tool use, context management, and lo...",
-     "match": "open-source models",
-     "role": "Member of Technical Staff (Applied AI Engineer, Agent Capabilities)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/5c561bd0-c180-4ee1-b079-647f3c20bdc0",
-     "posted": "2026-09-10"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Member of Technical Staff (AI Researcher)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764",
-     "posted": "2026-11-25"
-    },
-    {
-     "title": "Technical Recruiter, AI",
-     "url": "https://jobs.ashbyhq.com/Perplexity/ef269656-94ef-463a-ae0e-6102ca3a94dd",
-     "posted": "2026-10-13"
-    },
-    {
-     "title": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/f3814af2-55a3-49a5-b0cb-67199a2a45fb",
-     "posted": "2026-10-19"
-    },
-    {
-     "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Member of Technical Staff (Machine Learning Engineer, Ranking Quality - Search)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/19d8bcfd-e493-4b3a-b8fd-11a2a6502da2",
-     "posted": "2026-08-12"
-    },
-    {
-     "title": "Technical Sourcer, AI",
-     "url": "https://jobs.ashbyhq.com/Perplexity/3d7ef710-b1f6-4a80-af57-946f9bccd35b",
-     "posted": "2026-08-12"
-    },
-    {
-     "title": "Applied AI Architect, Perplexity Computer",
-     "url": "https://jobs.ashbyhq.com/Perplexity/4fba58de-a168-4948-9d82-a7d4b38f45f2",
-     "posted": "2026-08-26"
-    },
-    {
-     "title": "Product Manager, AI Capabilities",
-     "url": "https://jobs.ashbyhq.com/Perplexity/7f880194-7276-4b46-8a50-58b48da8882e",
-     "posted": "2026-09-02"
-    },
-    {
-     "title": "Member of Technical Staff (Applied AI Engineer, Agent Capabilities)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/5c561bd0-c180-4ee1-b079-647f3c20bdc0",
-     "posted": "2026-09-10"
-    },
-    {
-     "title": "Perplexity Research Fellowship",
-     "url": "https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8",
-     "posted": "2026-09-20"
-    },
-    {
-     "title": "Member of Technical Staff, AI Products (Early Career - Industry)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409",
-     "posted": "2026-09-23"
-    },
-    {
-     "title": "Member of Technical Staff (Machine Learning Engineer, Search Agent RL)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/9cec9b33-06f2-4ba1-8c9e-20a598361ca2",
-     "posted": "2026-10-06"
-    },
-    {
-     "title": "Member of Technical Staff (Perplexity Frontier Research)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/849874fd-ccb4-4d7e-8551-29c5a418e2c7",
-     "posted": "2026-11-25"
-    },
-    {
-     "title": "Research Site Lead (London)",
-     "url": "https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670",
-     "posted": "2026-12-02"
-    }
-   ],
-   "open_roles": 101,
-   "hf": null,
-   "score": 100,
-   "evidence_key": "f297d514ee96",
+   "evidence_key": "86a6679882c7",
    "brief": {
     "fit": "strong",
-    "what_they_would_train": "How their open-weight agent models handle tool use, context management and multi-step tasks inside Perplexity Computer and Comet.",
-    "why_now": "A December post for a London Research Site Lead lists reinforcement learning and continual learning as agenda items. A September applied AI role asks for post-training or RL experience on open-source models.",
-    "champion_role": "Research Site Lead (London)",
-    "first_question": "Your London research site will own RL and continual learning. Do you plan to build the training pipeline from agent traces in-house, or start on existing tooling?",
+    "what_they_would_train": "Likely the open-weight models behind Simulations, improving how they respond to shared interview prompts using customer feedback and eval results.",
+    "why_now": "Research Engineer and Research Scientist roles posted October 22 ask for multi-GPU fine-tuning of open-weight models and vLLM or SGLang serving. Simulations is described as actively shaped by customer feedback.",
+    "champion_role": "Head of Research or AI (inferred; no reporting line in the evidence), the likely hiring manager for the Research Engineer and Research Scientist roles",
+    "first_question": "Is the new Research Engineer meant to build your fine-tuning and eval pipeline from scratch, or to run experiments on existing infrastructure?",
     "evidence_ids": [
      "post_training",
-     "feedback_loop",
      "open_models",
-     "agent_product",
-     "evals"
-    ]
-   }
-  },
-  {
-   "name": "Reducto",
-   "slug": "reducto",
-   "website": "https://reducto.ai",
-   "one_liner": "The complete agentic document platform",
-   "team_size": 30,
-   "batch": "Winter 2024",
-   "industry": "B2B -> Engineering, Product and Design",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/reducto",
-   "board": {
-    "ats": "ashby",
-    "slug": "reducto"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "Reducto is the agentic document platform for leading AI teams who demand enterprise performance at scale",
-     "match": "agentic",
-     "role": "Trust & Compliance Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/8ead5296-fc0e-4145-849f-5a9954e8a6f4",
-     "posted": "2026-11-30"
-    },
-    "post_training": {
-     "quote": "Have experience with prompt engineering, fine-tuning, or building AI agents\n\n",
-     "match": "fine-tuning",
-     "role": "Backend/AI Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
-     "posted": "2026-11-03"
-    },
-    "evals": {
-     "quote": "Building internal tooling and evals to better understand/analyze failure cases\n\n",
-     "match": "evals",
-     "role": "Backend/AI Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
-     "posted": "2026-11-03"
-    },
-    "feedback_loop": {
-     "quote": "Making improvements to API design and pre-processing algorithms (chunking, structured extraction, etc.) based on customer feedback\n\n",
-     "match": "customer feedback",
-     "role": "Backend/AI Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
-     "posted": "2026-11-03"
-    },
-    "open_models": {
-     "quote": "Have contributed meaningfully to frameworks such as vLLM, SGLang, PyTorch, TensorRT-LLM, Ray, or related open-source systems.\n\n",
-     "match": "vLLM",
-     "role": "Senior Machine Learning Infrastructure Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/36de424a-cc97-4972-83c8-0a46b9954f65",
-     "posted": "2026-11-03"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Backend/AI Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Machine Learning Infra Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/df35cc55-1783-402d-b0d9-ca1352f50d0b",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior Machine Learning Infrastructure Engineer",
-     "url": "https://jobs.ashbyhq.com/reducto/36de424a-cc97-4972-83c8-0a46b9954f65",
-     "posted": "2026-11-03"
-    }
-   ],
-   "open_roles": 30,
-   "hf": {
-    "org": "Reducto",
-    "fullname": "Reducto",
-    "url": "https://huggingface.co/Reducto",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 100,
-   "evidence_key": "1f4a9cfe9839",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How their document models handle chunking and structured extraction on the failure cases their evals and customer feedback surface.",
-    "why_now": "Posts from November 2026 seek engineers to build evals on failure cases and ML infra engineers with vLLM and SGLang experience, which suggests they serve open-weight models. Fine-tuning appears only as one optional skill.",
-    "champion_role": "CTO or head of machine learning infrastructure",
-    "first_question": "When evals surface extraction failures today, do you fix them with prompts and preprocessing, or plan to fine-tune your own models on them?",
-    "evidence_ids": [
-     "agent_product",
      "evals",
-     "feedback_loop",
-     "post_training",
-     "open_models"
-    ]
-   }
-  },
-  {
-   "name": "Hyperbound",
-   "slug": "hyperbound",
-   "website": "https://hyperbound.ai",
-   "one_liner": "Revenue Activation Platform",
-   "team_size": 30,
-   "batch": "Summer 2023",
-   "industry": "B2B -> Sales",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/hyperbound",
-   "board": {
-    "ats": "ashby",
-    "slug": "hyperbound"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "At Hyperbound, we\u2019re building the AI Agent that turns those conversations into action, helping sales teams sharpen their skills, make better decisions, and move deals forward.\n\nHyperbound is the Revenue Activation Platform: an age...",
-     "match": "AI Agent",
-     "role": "Product Manager",
-     "url": "https://jobs.ashbyhq.com/Hyperbound/697528ec-2ede-424c-9ee0-6dee15d2c82c",
-     "posted": "2026-11-17"
-    },
-    "post_training": {
-     "quote": "You'll spend most of your time working fine-tuning and running open source models in production, pushing models on-device, and building the evaluation frameworks that tell us whether a change actually worked instead of trusting ou...",
-     "match": "fine-tuning",
-     "role": "Machine Learning Engineer",
-     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
-     "posted": "2026-08-28"
-    },
-    "evals": {
-     "quote": "...working fine-tuning and running open source models in production, pushing models on-device, and building the evaluation frameworks that tell us whether a change actually worked instead of trusting our gut.\n\nThis will probably be o...",
-     "match": "evaluation frameworks",
-     "role": "Machine Learning Engineer",
-     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
-     "posted": "2026-08-28"
-    },
-    "open_models": {
-     "quote": "You'll spend most of your time working fine-tuning and running open source models in production, pushing models on-device, and building the evaluation frameworks that tell us whether a change actually worked instead of trusting ou...",
-     "match": "open source models",
-     "role": "Machine Learning Engineer",
-     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
-     "posted": "2026-08-28"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Machine Learning Engineer",
-     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
-     "posted": "2026-08-28"
-    }
-   ],
-   "open_roles": 5,
-   "hf": null,
-   "score": 90,
-   "evidence_key": "2204f9555659",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their sales agent turns recorded sales conversations into coaching, decisions and next actions that move deals forward.",
-    "why_now": "Their open Machine Learning Engineer role centers on fine-tuning and running open source models in production and building evaluation frameworks to check whether changes actually worked.",
-    "champion_role": "Hiring manager for the Machine Learning Engineer role (likely head of AI or CTO)",
-    "first_question": "For fine-tuning open source models, are you planning to build the training and eval pipeline in-house, or would you use a platform for it?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "open_models",
-     "agent_product"
+     "feedback_loop"
     ]
    }
   },
@@ -693,16 +387,16 @@
     "slug": "suki"
    },
    "signals": {
-    "post_training": {
-     "quote": "Own the LLM layer underneath: orchestration, tool calling, MCP, RAG, memory and state, model routing and fallback, and inference across managed APIs and self-hosted models, including rolling out fine-tuned models with the ML team",
-     "match": "fine-tuned",
+    "agent_product": {
+     "quote": "AI agents and LLM systems end to end: Design, build, deploy and monitor real-time and background agents, including multi-agent systems that coordinate prior auth, referrals and orders, and agents that pause for clinician input and resume",
+     "match": "AI agents",
      "role": "Senior Software Engineer - AI/ML",
      "url": "https://www.suki.ai/open-positions?gh_jid=8174866003",
      "posted": "2026-11-28"
     },
-    "agent_product": {
-     "quote": "AI agents and LLM systems end to end: Design, build, deploy and monitor real-time and background agents, including multi-agent systems that coordinate prior auth, referrals and orders, and agents that pause for clinician input and resume",
-     "match": "AI agents",
+    "post_training": {
+     "quote": "Own the LLM layer underneath: orchestration, tool calling, MCP, RAG, memory and state, model routing and fallback, and inference across managed APIs and self-hosted models, including rolling out fine-tuned models with the ML team",
+     "match": "fine-tuned models",
      "role": "Senior Software Engineer - AI/ML",
      "url": "https://www.suki.ai/open-positions?gh_jid=8174866003",
      "posted": "2026-11-28"
@@ -747,18 +441,638 @@
    "open_roles": 8,
    "hf": null,
    "score": 90,
-   "evidence_key": "ce641934e58b",
+   "evidence_key": "9387ea67bd5d",
    "brief": {
     "fit": "strong",
-    "what_they_would_train": "How their agents coordinate prior auth, referrals and orders, including when to pause for clinician input and resume correctly.",
-    "why_now": "A late-November post says engineers will roll out fine-tuned and self-hosted models with the ML team while building agents and evals for Suki OS, so training work is starting now.",
-    "champion_role": "Senior Engineering Manager - AI",
-    "first_question": "How does your ML team produce fine-tuned models today, and do you plan to build the pipeline from agent traces and clinician corrections yourselves?",
+    "what_they_would_train": "How their agents coordinate prior authorizations, referrals and orders, including when to pause for clinician input and resume.",
+    "why_now": "A 2026-11-28 post says the AI platform spans agents, evals and self-hosted models, and the role will roll out fine-tuned models with an existing ML team.",
+    "champion_role": "Head of the ML team (inferred; no reporting line in the evidence). The open Senior Engineering Manager - AI role may also own it.",
+    "first_question": "When your ML team fine-tunes a model for the prior auth or referral agents, which steps do you run in-house and which would you hand off?",
     "evidence_ids": [
      "post_training",
+     "open_models",
+     "agent_product",
+     "evals"
+    ]
+   }
+  },
+  {
+   "name": "Greptile",
+   "slug": "greptile",
+   "website": "https://www.greptile.com",
+   "one_liner": "AI code review agent with complete context of your codebase",
+   "team_size": 35,
+   "batch": "Winter 2024",
+   "industry": "B2B -> Engineering, Product and Design",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/greptile",
+   "board": {
+    "ats": "ashby",
+    "slug": "greptile"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "Greptile is building the independent code validation layer for humans and AI agents",
+     "match": "AI agents",
+     "role": "Product Designer",
+     "url": "https://jobs.ashbyhq.com/greptile/f8469f80-c946-47b3-b5bc-341a4dd077dc",
+     "posted": "2026-11-16"
+    },
+    "post_training": {
+     "quote": "Design multi-agent systems, harnesses, and post-training experiments for code validation\n",
+     "match": "post-training",
+     "role": "Engineering, Research",
+     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
+     "posted": "2026-08-22"
+    },
+    "evals": {
+     "quote": "You'll push the quality of Greptile's agents and build the evals platform that tells us, and customers, whether a change actually made review better.\n",
+     "match": "evals",
+     "role": "Engineering, Research",
+     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
+     "posted": "2026-08-22"
+    },
+    "feedback_loop": {
+     "quote": "How do we turn customer feedback across 22,000+ teams into a clear roadmap?\n",
+     "match": "customer feedback",
+     "role": "PM, Core Product",
+     "url": "https://jobs.ashbyhq.com/greptile/26fc1fef-b29f-43f3-b076-342f70e80df8",
+     "posted": "2026-08-24"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Engineering, Research",
+     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
+     "posted": "2026-08-22"
+    }
+   ],
+   "open_roles": 19,
+   "hf": {
+    "org": "Greptile",
+    "fullname": "Greptile",
+    "url": "https://huggingface.co/Greptile",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 85,
+   "evidence_key": "9aa226fc4d87",
+   "brief": {
+    "fit": "strong",
+    "what_they_would_train": "How their code review agent validates code changes and flags real issues, measured by whether a change actually made review better.",
+    "why_now": "An open Engineering, Research role posted August 2026 covers designing harnesses and post-training experiments for code validation, plus building an evals platform to show whether changes improve review.",
+    "champion_role": "Head of Research or CTO (inferred; no reporting line in the evidence)",
+    "first_question": "For the post-training experiments in your research role, are you building the training and eval pipeline in-house, or would you use outside infrastructure?",
+    "evidence_ids": [
+     "post_training",
+     "evals",
+     "agent_product"
+    ]
+   }
+  },
+  {
+   "name": "Latent",
+   "slug": "latent",
+   "website": "https://latenthealth.com",
+   "one_liner": "Clinical AI that gets life-changing medicine to the people who need it",
+   "team_size": 140,
+   "batch": "Winter 2023",
+   "industry": "Healthcare -> Healthcare IT",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/latent",
+   "board": {
+    "ats": "ashby",
+    "slug": "latent"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "Latent is an enterprise pharmacy intelligence platform powered by a clinical agentic engine",
+     "match": "agentic",
+     "role": "Product Operations & Support Associate ",
+     "url": "https://jobs.ashbyhq.com/latent/cb474c7f-2197-474b-8c8c-53dc5f328cc9",
+     "posted": "2026-11-30"
+    },
+    "post_training": {
+     "quote": "You will decide when to use off-the-shelf models, invest in post-training, or take on research bets where our data and health-system relationships create an advantage.\n",
+     "match": "post-training",
+     "role": "Head of Applied AI",
+     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
+     "posted": "2026-10-12"
+    },
+    "evals": {
+     "quote": "Own Latent Agent, our evaluation framework, and the shared foundations for new AI use cases\n",
+     "match": "evaluation framework",
+     "role": "Head of Applied AI",
+     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
+     "posted": "2026-10-12"
+    },
+    "feedback_loop": {
+     "quote": "Use data and customer feedback to continuously improve features and workflows\n",
+     "match": "customer feedback",
+     "role": "Senior Product Manager",
+     "url": "https://jobs.ashbyhq.com/latent/f3a7311e-c731-4a24-aade-c4cf776919f7",
+     "posted": "2026-10-05"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Machine Learning Engineer",
+     "url": "https://jobs.ashbyhq.com/latent/233bbaac-d589-49f4-a8eb-6bb16673b060",
+     "posted": "2026-09-29"
+    },
+    {
+     "title": "Research Scientist",
+     "url": "https://jobs.ashbyhq.com/latent/648fa6e1-52b8-4c43-8cf9-ab80260ecb1d",
+     "posted": "2026-09-29"
+    },
+    {
+     "title": "Head of Applied AI",
+     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
+     "posted": "2026-10-12"
+    }
+   ],
+   "open_roles": 24,
+   "hf": null,
+   "score": 85,
+   "evidence_key": "51c8a802c5e6",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their clinical agentic engine handles pharmacy intelligence workflows, using Latent Agent eval results and customer feedback.",
+    "why_now": "An October 2026 Head of Applied AI posting says the hire will decide between off-the-shelf models and investing in post-training. Research Scientist and ML Engineer roles opened in September.",
+    "champion_role": "Head of Applied AI (inferred; no reporting line in the evidence)",
+    "first_question": "If you invest in post-training, would your new research hires build the training pipeline, or would you use a platform on your agent traces?",
+    "evidence_ids": [
+     "post_training",
+     "evals",
+     "agent_product",
+     "feedback_loop"
+    ]
+   }
+  },
+  {
+   "name": "TRM Labs",
+   "slug": "trm-labs",
+   "website": "https://trmlabs.com/",
+   "one_liner": "TRM is building a safer world for billions of people.",
+   "team_size": 400,
+   "batch": "Summer 2019",
+   "industry": "B2B -> Security",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/trm-labs",
+   "board": {
+    "ats": "ashby",
+    "slug": "trm-labs"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "...rience Lead, Support Systems and AI, you will own the systems behind that support: the support platform, the AI agents that answer customers first, and the routing and escalation paths that get hard problems to the right person fa...",
+     "match": "AI agents",
+     "role": "Customer Experience Lead, Support Systems and AI",
+     "url": "https://jobs.ashbyhq.com/trm-labs/1ffb8d68-a7bc-447d-aba2-38f145f1ce4a",
+     "posted": "2026-12-02"
+    },
+    "post_training": {
+     "quote": "Build AI agents (and fine-tune LLMs where it helps) so the intelligence underneath TRM's products is generated by models and agents, not only hand-built heuristics.\n",
+     "match": "fine-tune LLMs",
+     "role": "AI Scientist (LATAM)",
+     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+     "posted": "2026-11-11"
+    },
+    "feedback_loop": {
+     "quote": "Build complex algorithms with tight timeframes (1-2 sprints for MVP) and iterate based on real customer feedback.\n",
+     "match": "customer feedback",
+     "role": "AI Scientist (LATAM)",
+     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+     "posted": "2026-11-11"
+    },
+    "evals": {
+     "quote": "You build with AI every day and build agentic solutions on current frontier models, including MCP, retrieval, evals, and observability",
+     "match": "evals",
+     "role": "Senior Software Engineer, Internal Tools & AI Automation",
+     "url": "https://jobs.ashbyhq.com/trm-labs/d8498fe0-1f86-46e6-805a-626489ddd0cb",
+     "posted": "2026-11-05"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Senior Software Engineer, AI Engineer (Brazil)",
+     "url": "https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4",
+     "posted": "2026-09-09"
+    },
+    {
+     "title": "Senior Software Engineer, AI Engineer",
+     "url": "https://jobs.ashbyhq.com/trm-labs/892aad4d-cd63-47d6-8025-46019966f3c1",
+     "posted": "2026-09-09"
+    },
+    {
+     "title": "Strategic Finance Lead, R&D and AI Infrastructure",
+     "url": "https://jobs.ashbyhq.com/trm-labs/c887dc78-8009-47a6-809c-3e75148a70b6",
+     "posted": "2026-10-02"
+    },
+    {
+     "title": "Senior Machine Learning Engineer, Knowledge Layer",
+     "url": "https://jobs.ashbyhq.com/trm-labs/f906798e-b5da-440b-80a0-639356e72e1d",
+     "posted": "2026-10-27"
+    },
+    {
+     "title": "AI Scientist (LATAM)",
+     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
+     "posted": "2026-11-11"
+    },
+    {
+     "title": "Senior Software Engineer, Internal Tools & AI Automation",
+     "url": "https://jobs.ashbyhq.com/trm-labs/d8498fe0-1f86-46e6-805a-626489ddd0cb",
+     "posted": "2026-11-05"
+    },
+    {
+     "title": "AI Scientist ",
+     "url": "https://jobs.ashbyhq.com/trm-labs/db8831de-af2d-4c74-a6d7-2652984e176f",
+     "posted": "2026-11-11"
+    },
+    {
+     "title": "Customer Experience Lead, Support Systems and AI",
+     "url": "https://jobs.ashbyhq.com/trm-labs/1ffb8d68-a7bc-447d-aba2-38f145f1ce4a",
+     "posted": "2026-12-02"
+    }
+   ],
+   "open_roles": 88,
+   "hf": {
+    "org": "TRMLabs",
+    "fullname": "TRM Labs, INC",
+    "url": "https://huggingface.co/TRMLabs",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 85,
+   "evidence_key": "6e4a02c22fe7",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "Fine-tuned models and agents that replace hand-built heuristics in TRM's product intelligence, improved from real customer feedback.",
+    "why_now": "November 2026 AI Scientist posts call for building agents and fine-tuning LLMs where it helps, iterating on customer feedback. A December hire will own the support AI agents that answer customers first.",
+    "champion_role": "Head of AI or research leader over the AI Scientist team (inferred; no reporting line in the evidence)",
+    "first_question": "When your AI Scientists fine-tune an LLM, do you plan to build the trace, eval and training pipeline in-house, or use outside tooling?",
+    "evidence_ids": [
+     "post_training",
+     "feedback_loop",
+     "agent_product",
+     "evals"
+    ]
+   }
+  },
+  {
+   "name": "Sendbird",
+   "slug": "sendbird",
+   "website": "https://sendbird.com",
+   "one_liner": "The AI agent that doesn\u2019t just support, it delights.",
+   "team_size": 300,
+   "batch": "Winter 2016",
+   "industry": "B2B -> Engineering, Product and Design",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/sendbird",
+   "board": {
+    "ats": "greenhouse",
+    "slug": "sendbird"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "AI Agent Engineer, Intern",
+     "match": "AI Agent",
+     "role": " AI Agent Engineer, Intern",
+     "url": "https://sendbird.com/careers?gh_jid=8276676002",
+     "posted": "2026-11-03"
+    },
+    "feedback_loop": {
+     "quote": "...the AI Agent's positioning and define a clear PRD Analyze customer conversations, AI agent performance, and user feedback to identify recurring issues, investigate root causes, and recommend priorities for product improvement...",
+     "match": "user feedback",
+     "role": "Forward Deployed Product Manager, Intern",
+     "url": "https://sendbird.com/careers?gh_jid=8276047002",
+     "posted": "2026-12-03"
+    },
+    "post_training": {
+     "quote": "Distilled models for high-volume, latency-sensitive steps in our agents",
+     "match": "Distilled model",
+     "role": "Senior Machine Learning Engineer",
+     "url": "https://sendbird.com/careers?gh_jid=8949518002",
+     "posted": "2026-12-03"
+    },
+    "open_models": {
+     "quote": "Experience serving models in production with tools like vLLM, SGLang, TensorRT-LLM, Triton or ONNX Runtime",
+     "match": "vLLM",
+     "role": "Senior Machine Learning Engineer",
+     "url": "https://sendbird.com/careers?gh_jid=8949518002",
+     "posted": "2026-12-03"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": " AI Agent Engineer, Intern",
+     "url": "https://sendbird.com/careers?gh_jid=8276676002",
+     "posted": "2026-11-03"
+    },
+    {
+     "title": "Senior Machine Learning Engineer",
+     "url": "https://sendbird.com/careers?gh_jid=8949518002",
+     "posted": "2026-12-03"
+    }
+   ],
+   "open_roles": 5,
+   "hf": {
+    "org": "Sendbird",
+    "fullname": "Sendbird",
+    "url": "https://huggingface.co/Sendbird",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 80,
+   "evidence_key": "a1fd775601e5",
+   "brief": {
+    "fit": "strong",
+    "what_they_would_train": "Distilled open-weight models that handle the high-volume, latency-sensitive steps inside Sendbird's AI support agent, trained on real agent conversations.",
+    "why_now": "A Senior Machine Learning Engineer role posted 2026-12-03 covers distilled models for high-volume agent steps and serving with vLLM or SGLang. A PM intern role analyzes agent performance and customer conversations.",
+    "champion_role": "Head of Machine Learning or VP of Engineering (inferred; no reporting line in the evidence)",
+    "first_question": "For distilling models for your agent's high-volume steps, do you plan to build training and eval pipelines in-house, or adopt an existing platform?",
+    "evidence_ids": [
+     "post_training",
+     "open_models",
+     "feedback_loop",
+     "agent_product"
+    ]
+   }
+  },
+  {
+   "name": "Hex",
+   "website": "hex.tech",
+   "note": "data agents",
+   "source": "seed list",
+   "board": {
+    "ats": "ashby",
+    "slug": "hex"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "...ubhub/, Anthropic, and Gamma love Hex https://www.g2.com/products/hex-tech-hex/reviews for our beautiful UI, agentic superpowers, and boundless flexibility....",
+     "match": "agentic",
+     "role": "Engineering Director, Agent & Analytics",
+     "url": "https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777",
+     "posted": "2026-12-03"
+    },
+    "evals": {
+     "quote": "Contribute to research infrastructure including evals, production monitoring, training pipelines, and more\n",
+     "match": "evals",
+     "role": "AI Engineer Intern",
+     "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
+     "posted": "2026-10-12"
+    },
+    "post_training": {
+     "quote": "Partner with the CEO and CTO to define and execute on research strategy across post-training, model evaluation, search and retrieval, and continuous learning\n",
+     "match": "post-training",
+     "role": "Engineering Director, AI Engineering",
+     "url": "https://jobs.ashbyhq.com/hex/1377177b-5b95-4653-8d5b-17de7e14513a",
+     "posted": "2026-10-07"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "AI Engineer Intern",
+     "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
+     "posted": "2026-10-12"
+    },
+    {
+     "title": "Engineering Director, AI Engineering",
+     "url": "https://jobs.ashbyhq.com/hex/1377177b-5b95-4653-8d5b-17de7e14513a",
+     "posted": "2026-10-07"
+    }
+   ],
+   "open_roles": 32,
+   "hf": null,
+   "score": 75,
+   "evidence_key": "73f5b165aaa7",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How Hex's data agent handles analytics tasks, improved from production monitoring and evals of real agent use.",
+    "why_now": "Hex is hiring an Engineering Director, AI Engineering to define post-training, evaluation and continuous learning strategy with the CEO and CTO. An intern post adds work on evals, production monitoring and training pipelines.",
+    "champion_role": "CTO, working with the incoming Engineering Director, AI Engineering, who the posting says partners with the CEO and CTO",
+    "first_question": "As your new AI Engineering director sets post-training strategy, do you plan to build training pipelines in-house or use an external platform?",
+    "evidence_ids": [
+     "post_training",
+     "evals",
+     "agent_product"
+    ]
+   }
+  },
+  {
+   "name": "Salient",
+   "slug": "salient",
+   "website": "https://www.trysalient.com",
+   "one_liner": "AI Servicing for Auto Lenders",
+   "team_size": 40,
+   "batch": "Winter 2023",
+   "industry": "B2B",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/salient",
+   "board": {
+    "ats": "ashby",
+    "slug": "salient"
+   },
+   "signals": {
+    "evals": {
+     "quote": "Develop evals, harnesses, and monitoring that reflect real borrower conversations, not just clean benchmarks.\n",
+     "match": "evals",
+     "role": "Member of Technical Staff, Applied AI \u2013 Speech",
+     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
+     "posted": "2026-11-11"
+    },
+    "agent_product": {
+     "quote": "Salient builds AI agents for regulated financial services",
+     "match": "AI agents",
+     "role": "Product Manager, Flyn",
+     "url": "https://jobs.ashbyhq.com/salient/da38c4cf-8a45-4af6-9a95-c4ba1a3f07e1",
+     "posted": "2026-12-01"
+    },
+    "post_training": {
+     "quote": "Experience post-training or adapting language models for voice agents, and building evals that predict production quality.\n",
+     "match": "post-training",
+     "role": "Member of Technical Staff, Applied AI \u2013 Speech",
+     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
+     "posted": "2026-11-11"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Lead Product Manager, Voice AI",
+     "url": "https://jobs.ashbyhq.com/salient/97f492e7-959c-439e-8271-3101ecadd972",
+     "posted": "2026-09-25"
+    },
+    {
+     "title": "Member of Technical Staff, Applied AI \u2013 Speech",
+     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
+     "posted": "2026-11-11"
+    }
+   ],
+   "open_roles": 8,
+   "hf": null,
+   "score": 75,
+   "evidence_key": "d181e48e45cf",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their voice agents handle real borrower servicing conversations for auto lenders, measured against evals built from those calls.",
+    "why_now": "A November Applied AI \u2013 Speech posting asks for experience post-training or adapting language models for voice agents. It also asks for evals that reflect real borrower conversations, so they appear to be staffing this work now.",
+    "champion_role": "Head of Applied AI or CTO (inferred; no reporting line appears in the posts)",
+    "first_question": "When your speech team adapts models on borrower call data, do you plan to build that training pipeline in-house or use an outside platform?",
+    "evidence_ids": [
+     "post_training",
+     "evals",
+     "agent_product"
+    ]
+   }
+  },
+  {
+   "name": "Reducto",
+   "slug": "reducto",
+   "website": "https://reducto.ai",
+   "one_liner": "The complete agentic document platform",
+   "team_size": 30,
+   "batch": "Winter 2024",
+   "industry": "B2B -> Engineering, Product and Design",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/reducto",
+   "board": {
+    "ats": "ashby",
+    "slug": "reducto"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "Reducto is the agentic document platform for leading AI teams who demand enterprise performance at scale",
+     "match": "agentic",
+     "role": "Trust & Compliance Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/8ead5296-fc0e-4145-849f-5a9954e8a6f4",
+     "posted": "2026-11-30"
+    },
+    "evals": {
+     "quote": "Building internal tooling and evals to better understand/analyze failure cases\n",
+     "match": "evals",
+     "role": "Backend/AI Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
+     "posted": "2026-11-03"
+    },
+    "feedback_loop": {
+     "quote": "Making improvements to API design and pre-processing algorithms (chunking, structured extraction, etc.) based on customer feedback\n",
+     "match": "customer feedback",
+     "role": "Backend/AI Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
+     "posted": "2026-11-03"
+    },
+    "open_models": {
+     "quote": "Have contributed meaningfully to frameworks such as vLLM, SGLang, PyTorch, TensorRT-LLM, Ray, or related open-source systems.\n",
+     "match": "vLLM",
+     "role": "Senior Machine Learning Infrastructure Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/36de424a-cc97-4972-83c8-0a46b9954f65",
+     "posted": "2026-11-03"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Backend/AI Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea",
+     "posted": "2026-11-03"
+    },
+    {
+     "title": "Machine Learning Infra Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/df35cc55-1783-402d-b0d9-ca1352f50d0b",
+     "posted": "2026-11-03"
+    },
+    {
+     "title": "Senior Machine Learning Infrastructure Engineer",
+     "url": "https://jobs.ashbyhq.com/reducto/36de424a-cc97-4972-83c8-0a46b9954f65",
+     "posted": "2026-11-03"
+    }
+   ],
+   "open_roles": 30,
+   "hf": {
+    "org": "Reducto",
+    "fullname": "Reducto",
+    "url": "https://huggingface.co/Reducto",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 60,
+   "evidence_key": "ef1d6d18797b",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their document models handle structured extraction and chunking on the failure cases their evals surface from customer documents.",
+    "why_now": "Current posts call for evals to analyze failure cases and for extraction improvements driven by customer feedback. ML infrastructure hires with vLLM and SGLang experience suggest they serve open models, though no training work is shown.",
+    "champion_role": "Head of Machine Learning or CTO (inferred; no reporting line appears in the evidence)",
+    "first_question": "When your evals flag extraction failures today, how do you turn them into model improvements, and would you build that training loop in-house?",
+    "evidence_ids": [
      "agent_product",
      "evals",
+     "feedback_loop",
      "open_models"
+    ]
+   }
+  },
+  {
+   "name": "Hyperbound",
+   "slug": "hyperbound",
+   "website": "https://hyperbound.ai",
+   "one_liner": "Revenue Activation Platform",
+   "team_size": 30,
+   "batch": "Summer 2023",
+   "industry": "B2B -> Sales",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/hyperbound",
+   "board": {
+    "ats": "ashby",
+    "slug": "hyperbound"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "At Hyperbound, we\u2019re building the AI Agent that turns those conversations into action, helping sales teams sharpen their skills, make better decisions, and move deals forward.\n",
+     "match": "AI Agent",
+     "role": "Product Manager",
+     "url": "https://jobs.ashbyhq.com/Hyperbound/697528ec-2ede-424c-9ee0-6dee15d2c82c",
+     "posted": "2026-11-17"
+    },
+    "evals": {
+     "quote": "You'll spend most of your time working fine-tuning and running open source models in production, pushing models on-device, and building the evaluation frameworks that tell us whether a change actually worked instead of trusting our gut.\n",
+     "match": "evaluation frameworks",
+     "role": "Machine Learning Engineer",
+     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
+     "posted": "2026-08-28"
+    },
+    "open_models": {
+     "quote": "You'll spend most of your time working fine-tuning and running open source models in production, pushing models on-device, and building the evaluation frameworks that tell us whether a change actually worked instead of trusting our gut.\n",
+     "match": "open source models",
+     "role": "Machine Learning Engineer",
+     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
+     "posted": "2026-08-28"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Machine Learning Engineer",
+     "url": "https://jobs.ashbyhq.com/Hyperbound/e58222f2-3835-4107-863c-c68947e48489",
+     "posted": "2026-08-28"
+    }
+   ],
+   "open_roles": 5,
+   "hf": null,
+   "score": 50,
+   "evidence_key": "83e8d0c68ab3",
+   "brief": {
+    "fit": "strong",
+    "what_they_would_train": "How their sales agent turns recorded sales conversations into coaching feedback and next-step recommendations that move deals forward.",
+    "why_now": "An August 2026 ML Engineer post says the role fine-tunes and runs open source models in production and builds evaluation frameworks. A November 2026 Product Manager post shows the sales agent is still being built out.",
+    "champion_role": "Head of AI or CTO (inferred; no reporting line in the evidence)",
+    "first_question": "Is the new ML engineer meant to build your fine-tuning and eval pipeline from scratch, or to improve models on an existing training stack?",
+    "evidence_ids": [
+     "open_models",
+     "evals",
+     "agent_product"
     ]
    }
   },
@@ -772,13 +1086,6 @@
     "slug": "alphasense"
    },
    "signals": {
-    "post_training": {
-     "quote": "What You\u2019ll Do: Be the trusted expert in the room: Lead forward-deployed client engagements to build bespoke AI applications and fine-tune our product for specific workflows and outcomes",
-     "match": "fine-tune",
-     "role": "AI Deployment Lead, Hedge Funds",
-     "url": "https://job-boards.greenhouse.io/alphasense/jobs/8649757002",
-     "posted": "2026-11-09"
-    },
     "agent_product": {
      "quote": "Identify new high impact AI-driven functionality and data sets and formulate the licensing target vendor or self-sourcing strategy to introduce new content into the AlphaSense platform and agentic workflows",
      "match": "agentic",
@@ -865,17 +1172,83 @@
    ],
    "open_roles": 164,
    "hf": null,
-   "score": 85,
-   "evidence_key": "1873a85766ec",
+   "score": 45,
+   "evidence_key": "64d7beef97ec",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their investment banking agent builds comps, valuation models and Excel-formatted deliverables that score well on internal benchmarks.",
-    "why_now": "The November IB workflow post asks for benchmarks to score and improve agentic capabilities with the AI research team, and a hedge fund deployment role mentions fine-tuning the product for specific workflows.",
-    "champion_role": "Senior Engineering Manager, AI",
-    "first_question": "When your AI research team scores the IB agent against the new benchmarks, how do failures become model improvements, and who builds that pipeline?",
+    "what_they_would_train": "How their agentic workflows produce investment banking deliverables such as comps, valuations, financial models and Excel formatting.",
+    "why_now": "A November posting asks a Senior PM to build evaluation benchmarks for IB deliverables and work with the AI research team to score and improve agentic output. The posts show no training work yet.",
+    "champion_role": "Head of the AI research team (inferred; posts mention an AI research team but give no reporting line)",
+    "first_question": "When your evals flag weak comps or valuation outputs, does your AI research team plan to fine-tune models itself or rely on prompts and vendors?",
     "evidence_ids": [
      "evals",
-     "post_training",
+     "agent_product"
+    ]
+   }
+  },
+  {
+   "name": "Confido",
+   "slug": "confido",
+   "website": "https://www.confidotech.com",
+   "one_liner": "AI-enabled financial automation and intelligence for CPG Brands",
+   "team_size": 65,
+   "batch": "Summer 2021",
+   "industry": "B2B -> Finance and Accounting",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/confido",
+   "board": {
+    "ats": "ashby",
+    "slug": "confido"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "Define and maintain core metrics in the semantic layer so reporting holds up for people and AI agents\n",
+     "match": "AI agents",
+     "role": "Finance Data Analyst",
+     "url": "https://jobs.ashbyhq.com/confido/50c22a78-47d1-4c7d-a05c-deaa4912e824",
+     "posted": "2026-11-04"
+    },
+    "evals": {
+     "quote": "Design agentic workflows that retrieve and reason over fragmented enterprise systems, with the eval harnesses and guardrails to run them in production\n",
+     "match": "eval",
+     "role": "Applied AI/ML Engineer",
+     "url": "https://jobs.ashbyhq.com/confido/3a95d866-2e8f-432a-927d-8679386cefe2",
+     "posted": "2026-08-14"
+    },
+    "feedback_loop": {
+     "quote": "Cross-Functional Feedback Loop\n   \n",
+     "match": "Feedback Loop",
+     "role": "Solution Engineer, Partners & Alliances ",
+     "url": "https://jobs.ashbyhq.com/confido/81ea38b0-6d3e-4213-bcec-d248323e2dff",
+     "posted": "2026-12-02"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Applied AI/ML Engineer",
+     "url": "https://jobs.ashbyhq.com/confido/3a95d866-2e8f-432a-927d-8679386cefe2",
+     "posted": "2026-08-14"
+    }
+   ],
+   "open_roles": 25,
+   "hf": {
+    "org": "Confido",
+    "fullname": "Confido",
+    "url": "https://huggingface.co/Confido",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 45,
+   "evidence_key": "6a97a3d8081f",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their finance agents retrieve and reason over fragmented enterprise systems to produce reliable CPG financial reporting and automation.",
+    "why_now": "An open Applied AI/ML Engineer role asks for agentic workflows with eval harnesses and guardrails in production. A November post adds that metrics must hold up for AI agents. No training work appears yet.",
+    "champion_role": "Head of AI or CTO (inferred; the evidence shows no reporting line for the Applied AI/ML Engineer role)",
+    "first_question": "When your eval harnesses flag agent reasoning failures on enterprise data, how do you fix them today, and would you build model training in-house?",
+    "evidence_ids": [
+     "evals",
      "agent_product"
     ]
    }
@@ -891,7 +1264,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Marketing Engineer (AI Agents)",
+     "quote": "arketing Engineer (AI Agents)",
      "match": "AI Agents",
      "role": "Marketing Engineer (AI Agents)",
      "url": "https://job-boards.greenhouse.io/cresta/jobs/5476127008",
@@ -910,13 +1283,6 @@
      "role": "Senior Technical Product Marketing Manager, AI Agent",
      "url": "https://job-boards.greenhouse.io/cresta/jobs/5460669008",
      "posted": "2026-10-21"
-    },
-    "post_training": {
-     "quote": "fine-tune prompts and configurations) and troubleshoot issues in complex enterprise environments",
-     "match": "fine-tune",
-     "role": "Senior Forward Deployed Engineer (AI Agent)",
-     "url": "https://job-boards.greenhouse.io/cresta/jobs/5107283008",
-     "posted": "2026-10-19"
     }
    },
    "ml_roles": [
@@ -1055,1272 +1421,18 @@
     "post_training_models": [],
     "post_training_count": 0
    },
-   "score": 85,
-   "evidence_key": "f409c088281c",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How their contact center AI agent, including voice, handles customer conversations in enterprise deployments, using forward deployed engineers' fixes as corrections.",
-    "why_now": "Since October 2026 they have opened many forward deployed AI Agent roles that fine-tune prompts and configurations per enterprise customer. Fixes currently live in prompts rather than model weights, and they are adding AI quality assurance.",
-    "champion_role": "VP of Engineering for the AI Agent product; Lead Engineer - AI Agent Voice Experience is a likely technical entry point",
-    "first_question": "When forward deployed engineers fix agent behavior for a customer, does that fix ever reach model weights, and would your team build that themselves?",
-    "evidence_ids": [
-     "post_training",
-     "feedback_loop",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Deepgram",
-   "slug": "deepgram",
-   "website": "https://www.deepgram.com",
-   "one_liner": "Making voice AI conversations actually conversational ",
-   "team_size": 280,
-   "batch": "Winter 2016",
-   "industry": "B2B -> Engineering, Product and Design",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/deepgram",
-   "board": {
-    "ats": "ashby",
-    "slug": "deepgram"
-   },
-   "signals": {
-    "evals": {
-     "quote": "Still love training runs, failed evals, and architecture arguments, even as most of your impact now comes through the people you lead.\n\n",
-     "match": "evals",
-     "role": "Director of Research, Text-to-Speech",
-     "url": "https://jobs.ashbyhq.com/Deepgram/6e3344f4-48c7-4127-871c-3f1dada45323",
-     "posted": "2026-12-01"
-    },
-    "agent_product": {
-     "quote": "SDET, Agentic AI (Desktop Apps)",
-     "match": "Agentic",
-     "role": "SDET, Agentic AI (Desktop Apps)",
-     "url": "https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
-     "posted": "2026-12-01"
-    },
-    "post_training": {
-     "quote": "Research Engineer, Post-Training",
-     "match": "Post-Training",
-     "role": "Research Engineer, Post-Training",
-     "url": "https://jobs.ashbyhq.com/Deepgram/dcea53a5-5650-406d-a154-fad077c4b81b",
-     "posted": "2026-10-19"
-    },
-    "feedback_loop": {
-     "quote": "Feedback loop to product and engineering: Translate real-world deployment challenges into actionable requirements for Deepgram\u2019s product and engineering teams",
-     "match": "Feedback loop",
-     "role": "Senior Forward Deployed Engineer (FDE), Strategic Accounts",
-     "url": "https://jobs.ashbyhq.com/Deepgram/1645ceac-3ef9-45ba-8386-49c7c43b14f0",
-     "posted": "2026-08-31"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Research Staff, Voice AI Foundations",
-     "url": "https://jobs.ashbyhq.com/Deepgram/7cf277bc-a192-4007-a77a-fafbf8276a5e",
-     "posted": "2026-08-23"
-    },
-    {
-     "title": "Research Staff, Voice AI Foundations [Remote]",
-     "url": "https://jobs.ashbyhq.com/Deepgram/12fd68d7-5034-41f5-a992-022691a25f53",
-     "posted": "2026-10-10"
-    },
-    {
-     "title": "Research Staff, LLMs",
-     "url": "https://jobs.ashbyhq.com/Deepgram/39c2b79b-0269-4711-9354-be5ccf747a98",
-     "posted": "2026-11-15"
-    },
-    {
-     "title": "Senior/Staff Software Engineer, Frontier Research",
-     "url": "https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29",
-     "posted": "2026-08-23"
-    },
-    {
-     "title": "Director of Research, Text-to-Speech",
-     "url": "https://jobs.ashbyhq.com/Deepgram/6e3344f4-48c7-4127-871c-3f1dada45323",
-     "posted": "2026-12-01"
-    },
-    {
-     "title": "SDET, Agentic AI (Desktop Apps)",
-     "url": "https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
-     "posted": "2026-12-01"
-    },
-    {
-     "title": "Director of AI/ML Research, Text-to-Speech",
-     "url": "https://jobs.ashbyhq.com/Deepgram/a0678103-1b9c-44a4-92c0-f705850a8fa1",
-     "posted": "2026-12-01"
-    },
-    {
-     "title": "Staff Product Manager, AI Applications",
-     "url": "https://jobs.ashbyhq.com/Deepgram/9762d2a1-3d07-4e65-a0bb-6ed8162ca7d5",
-     "posted": "2026-10-09"
-    },
-    {
-     "title": "Research Staff, Applied Voice AI",
-     "url": "https://jobs.ashbyhq.com/Deepgram/8e80b2ec-a88d-4b70-8ddd-0f7021f1554b",
-     "posted": "2026-10-19"
-    },
-    {
-     "title": "Research Engineer, Post-Training",
-     "url": "https://jobs.ashbyhq.com/Deepgram/dcea53a5-5650-406d-a154-fad077c4b81b",
-     "posted": "2026-10-19"
-    },
-    {
-     "title": "People AI Operations Specialist",
-     "url": "https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4",
-     "posted": "2026-11-18"
-    },
-    {
-     "title": "Staff Sales Engineer, Voice AI",
-     "url": "https://jobs.ashbyhq.com/Deepgram/4caace1a-beb8-43bc-a69a-4952e6214af7",
-     "posted": "2026-10-20"
-    },
-    {
-     "title": "Research Staff, LLMs [EMEA - Remote]",
-     "url": "https://jobs.ashbyhq.com/Deepgram/dd71e31d-2b22-4e9b-8f24-bdd221ea13fa",
-     "posted": "2026-11-02"
-    },
-    {
-     "title": "Software Engineer - Applied AI",
-     "url": "https://jobs.ashbyhq.com/Deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41",
-     "posted": "2026-11-04"
-    }
-   ],
-   "open_roles": 32,
-   "hf": {
-    "org": "Deepgram",
-    "fullname": "Deepgram",
-    "url": "https://huggingface.co/Deepgram",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 85,
-   "evidence_key": "0d574eacf81f",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their voice and LLM models handle real customer conversations, using deployment issues surfaced by forward deployed engineers.",
-    "why_now": "They opened a Research Engineer, Post-Training role in October, Research Staff, LLMs in November, and two text-to-speech research director roles in December that mention training runs and failed evals.",
-    "champion_role": "Director of Research, Text-to-Speech",
-    "first_question": "When field engineers flag a deployment failure, how does that become post-training data today, and who owns building that pipeline?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "feedback_loop",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Greptile",
-   "slug": "greptile",
-   "website": "https://www.greptile.com",
-   "one_liner": "AI code review agent with complete context of your codebase",
-   "team_size": 35,
-   "batch": "Winter 2024",
-   "industry": "B2B -> Engineering, Product and Design",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/greptile",
-   "board": {
-    "ats": "ashby",
-    "slug": "greptile"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "PRODUCT DESIGNER\n\nGreptile is building the independent code validation layer for humans and AI agents",
-     "match": "AI agents",
-     "role": "Product Designer",
-     "url": "https://jobs.ashbyhq.com/greptile/f8469f80-c946-47b3-b5bc-341a4dd077dc",
-     "posted": "2026-11-16"
-    },
-    "post_training": {
-     "quote": "Design multi-agent systems, harnesses, and post-training experiments for code validation\n\n",
-     "match": "post-training",
-     "role": "Engineering, Research",
-     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
-     "posted": "2026-08-22"
-    },
-    "evals": {
-     "quote": "...oss defense, financial services, and healthcare.\n\nYou'll push the quality of Greptile's agents and build the evals platform that tells us, and customers, whether a change actually made review better.\n\n\nPROBLEMS WE'RE EXCITED ABOUT...",
-     "match": "evals",
-     "role": "Engineering, Research",
-     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
-     "posted": "2026-08-22"
-    },
-    "feedback_loop": {
-     "quote": "How do we turn customer feedback across 22,000+ teams into a clear roadmap?\n\n\nTRAJECTORY\n\n",
-     "match": "customer feedback",
-     "role": "PM, Core Product",
-     "url": "https://jobs.ashbyhq.com/greptile/26fc1fef-b29f-43f3-b076-342f70e80df8",
-     "posted": "2026-08-24"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Engineering, Research",
-     "url": "https://jobs.ashbyhq.com/greptile/ce47ec13-9aa2-4313-908d-8cfdb1e621be",
-     "posted": "2026-08-22"
-    }
-   ],
-   "open_roles": 19,
-   "hf": {
-    "org": "Greptile",
-    "fullname": "Greptile",
-    "url": "https://huggingface.co/Greptile",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 85,
-   "evidence_key": "f69fb2f94ba2",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their code review agent decides which issues to flag in a pull request, so its review comments actually catch real problems.",
-    "why_now": "An open research engineering role will design harnesses and post-training experiments for code validation, and will build the evals platform that shows whether a change made review better.",
-    "champion_role": "Engineering, Research lead (the hiring manager for the research engineering role)",
-    "first_question": "For the post-training experiments this research hire will run, do you plan to build the training and eval pipeline yourselves, or use outside tooling?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product",
-     "feedback_loop"
-    ]
-   }
-  },
-  {
-   "name": "Latent",
-   "slug": "latent",
-   "website": "https://latenthealth.com",
-   "one_liner": "Clinical AI that gets life-changing medicine to the people who need it",
-   "team_size": 140,
-   "batch": "Winter 2023",
-   "industry": "Healthcare -> Healthcare IT",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/latent",
-   "board": {
-    "ats": "ashby",
-    "slug": "latent"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "PRODUCT OPERATIONS & SUPPORT ASSOCIATE\n\n\n\n\nABOUT LATENT\n\nLatent is an enterprise pharmacy intelligence platform powered by a clinical agentic engine",
-     "match": "agentic",
-     "role": "Product Operations & Support Associate ",
-     "url": "https://jobs.ashbyhq.com/latent/cb474c7f-2197-474b-8c8c-53dc5f328cc9",
-     "posted": "2026-11-30"
-    },
-    "post_training": {
-     "quote": "You will decide when to use off-the-shelf models, invest in post-training, or take on research bets where our data and health-system relationships create an advantage.\n\nThis is both a technical and organizational leadership role",
-     "match": "post-training",
-     "role": "Head of Applied AI",
-     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
-     "posted": "2026-10-12"
-    },
-    "evals": {
-     "quote": "Own Latent Agent, our evaluation framework, and the shared foundations for new AI use cases\n\n",
-     "match": "evaluation framework",
-     "role": "Head of Applied AI",
-     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
-     "posted": "2026-10-12"
-    },
-    "feedback_loop": {
-     "quote": "Use data and customer feedback to continuously improve features and workflows\n\n\u00a0\n\n\nWHAT WE'RE LOOKING FOR\n\n",
-     "match": "customer feedback",
-     "role": "Senior Product Manager",
-     "url": "https://jobs.ashbyhq.com/latent/f3a7311e-c731-4a24-aade-c4cf776919f7",
-     "posted": "2026-10-05"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Machine Learning Engineer",
-     "url": "https://jobs.ashbyhq.com/latent/233bbaac-d589-49f4-a8eb-6bb16673b060",
-     "posted": "2026-09-29"
-    },
-    {
-     "title": "Research Scientist",
-     "url": "https://jobs.ashbyhq.com/latent/648fa6e1-52b8-4c43-8cf9-ab80260ecb1d",
-     "posted": "2026-09-29"
-    },
-    {
-     "title": "Head of Applied AI",
-     "url": "https://jobs.ashbyhq.com/latent/135e2c49-440b-496d-92aa-541143b252f3",
-     "posted": "2026-10-12"
-    }
-   ],
-   "open_roles": 24,
-   "hf": null,
-   "score": 85,
-   "evidence_key": "33518b0ab5f4",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How Latent Agent, their clinical agentic engine, handles pharmacy workflows, improved from evals and customer feedback.",
-    "why_now": "A Head of Applied AI role posted in October will own the evaluation framework and decide whether to invest in post-training. Machine Learning Engineer and Research Scientist roles opened in late September.",
-    "champion_role": "Head of Applied AI",
-    "first_question": "If your new Head of Applied AI chooses post-training, would your ML and research hires build that pipeline, or would you use an external platform?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product",
-     "feedback_loop"
-    ]
-   }
-  },
-  {
-   "name": "Photoroom",
-   "slug": "photoroom",
-   "website": "https://photoroom.com/",
-   "one_liner": "Power commerce photography with generative AI",
-   "team_size": 100,
-   "batch": "Summer 2020",
-   "industry": "Consumer -> Content",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/photoroom",
-   "board": {
-    "ats": "ashby",
-    "slug": "photoroom"
-   },
-   "signals": {
-    "evals": {
-     "quote": "Expand and improve our AI gateway, including safeguards, evals, cost and observability, giving teams the ability to ship with little to no code and build skills that we can ship directly to users.\n\n",
-     "match": "evals",
-     "role": "Staff Product Manager, Agentic & AI Platform",
-     "url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-     "posted": "2026-10-26"
-    },
-    "agent_product": {
-     "quote": "Staff Product Manager, Agentic & AI Platform",
-     "match": "Agentic",
-     "role": "Staff Product Manager, Agentic & AI Platform",
-     "url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-     "posted": "2026-10-26"
-    },
-    "post_training": {
-     "quote": "...of short, high-impact projects.\n\nYou'll work on focused ML problems with a clear product outcome, sometimes fine-tuning one of our models, sometimes integrating the best externally available model, but always choosing the fastest...",
-     "match": "fine-tuning",
-     "role": "Product ML Engineer",
-     "url": "https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59",
-     "posted": "2026-11-15"
-    },
-    "feedback_loop": {
-     "quote": "You enjoy short feedback loops and would rather ship something useful, learn from users and improve it than spend months optimising something that hasn't reached production.\n\n",
-     "match": "feedback loops",
-     "role": "Product ML Engineer",
-     "url": "https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59",
-     "posted": "2026-11-15"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Staff Product Manager, Agentic & AI Platform",
-     "url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-     "posted": "2026-10-26"
-    },
-    {
-     "title": "Product ML Engineer",
-     "url": "https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59",
-     "posted": "2026-11-15"
-    }
-   ],
-   "open_roles": 8,
-   "hf": {
-    "org": "Photoroom",
-    "fullname": "Photoroom",
-    "url": "https://huggingface.co/Photoroom",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 85,
-   "evidence_key": "ed39112b6a1d",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "The agentic skills built on their AI gateway and shipped to users, improved from gateway evals and user feedback.",
-    "why_now": "An October 2026 post seeks a Staff PM to expand the AI gateway's evals, safeguards and observability. A November post says Product ML Engineers sometimes fine-tune Photoroom's own models and learn from users.",
-    "champion_role": "Staff Product Manager, Agentic & AI Platform",
-    "first_question": "When you choose between fine-tuning one of your models and integrating an external one, what decides it, and who builds the training pipeline?",
-    "evidence_ids": [
-     "evals",
-     "agent_product",
-     "post_training",
-     "feedback_loop"
-    ]
-   }
-  },
-  {
-   "name": "TRM Labs",
-   "slug": "trm-labs",
-   "website": "https://trmlabs.com/",
-   "one_liner": "TRM is building a safer world for billions of people.",
-   "team_size": 400,
-   "batch": "Summer 2019",
-   "industry": "B2B -> Security",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/trm-labs",
-   "board": {
-    "ats": "ashby",
-    "slug": "trm-labs"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "...rience Lead, Support Systems and AI, you will own the systems behind that support: the support platform, the AI agents that answer customers first, and the routing and escalation paths that get hard problems to the right person fa...",
-     "match": "AI agents",
-     "role": "Customer Experience Lead, Support Systems and AI",
-     "url": "https://jobs.ashbyhq.com/trm-labs/1ffb8d68-a7bc-447d-aba2-38f145f1ce4a",
-     "posted": "2026-12-02"
-    },
-    "post_training": {
-     "quote": "Build AI agents (and fine-tune LLMs where it helps) so the intelligence underneath TRM's products is generated by models and agents, not only hand-built heuristics.\n\n",
-     "match": "fine-tune",
-     "role": "AI Scientist (LATAM)",
-     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
-     "posted": "2026-11-11"
-    },
-    "feedback_loop": {
-     "quote": "Build complex algorithms with tight timeframes (1-2 sprints for MVP) and iterate based on real customer feedback.\n\n",
-     "match": "customer feedback",
-     "role": "AI Scientist (LATAM)",
-     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
-     "posted": "2026-11-11"
-    },
-    "evals": {
-     "quote": "You build with AI every day and build agentic solutions on current frontier models, including MCP, retrieval, evals, and observability",
-     "match": "evals",
-     "role": "Senior Software Engineer, Internal Tools & AI Automation",
-     "url": "https://jobs.ashbyhq.com/trm-labs/d8498fe0-1f86-46e6-805a-626489ddd0cb",
-     "posted": "2026-11-05"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Senior Software Engineer, AI Engineer (Brazil)",
-     "url": "https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4",
-     "posted": "2026-09-09"
-    },
-    {
-     "title": "Senior Software Engineer, AI Engineer",
-     "url": "https://jobs.ashbyhq.com/trm-labs/892aad4d-cd63-47d6-8025-46019966f3c1",
-     "posted": "2026-09-09"
-    },
-    {
-     "title": "Strategic Finance Lead, R&D and AI Infrastructure",
-     "url": "https://jobs.ashbyhq.com/trm-labs/c887dc78-8009-47a6-809c-3e75148a70b6",
-     "posted": "2026-10-02"
-    },
-    {
-     "title": "Senior Machine Learning Engineer, Knowledge Layer",
-     "url": "https://jobs.ashbyhq.com/trm-labs/f906798e-b5da-440b-80a0-639356e72e1d",
-     "posted": "2026-10-27"
-    },
-    {
-     "title": "AI Scientist (LATAM)",
-     "url": "https://jobs.ashbyhq.com/trm-labs/e069ef89-1171-4242-afe7-ec662be7fd15",
-     "posted": "2026-11-11"
-    },
-    {
-     "title": "Senior Software Engineer, Internal Tools & AI Automation",
-     "url": "https://jobs.ashbyhq.com/trm-labs/d8498fe0-1f86-46e6-805a-626489ddd0cb",
-     "posted": "2026-11-05"
-    },
-    {
-     "title": "AI Scientist ",
-     "url": "https://jobs.ashbyhq.com/trm-labs/db8831de-af2d-4c74-a6d7-2652984e176f",
-     "posted": "2026-11-11"
-    },
-    {
-     "title": "Customer Experience Lead, Support Systems and AI",
-     "url": "https://jobs.ashbyhq.com/trm-labs/1ffb8d68-a7bc-447d-aba2-38f145f1ce4a",
-     "posted": "2026-12-02"
-    }
-   ],
-   "open_roles": 88,
-   "hf": {
-    "org": "TRMLabs",
-    "fullname": "TRM Labs, INC",
-    "url": "https://huggingface.co/TRMLabs",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 85,
-   "evidence_key": "d0602dfd150b",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their product agents generate the intelligence now produced by hand-built heuristics, refined using real customer feedback.",
-    "why_now": "November AI Scientist posts call for building agents and fine-tuning LLMs, iterating on real customer feedback in 1-2 sprint cycles. Engineers already build agentic solutions with evals and observability.",
-    "champion_role": "Head of AI (likely hiring manager for the AI Scientist roles; no reporting line stated)",
-    "first_question": "When your new AI Scientists fine-tune LLMs, do you plan to build the training and eval pipeline in-house or use an external platform?",
-    "evidence_ids": [
-     "post_training",
-     "feedback_loop",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Writer",
-   "website": "writer.com",
-   "note": "enterprise agents",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "writer"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "You'll drive a high-impact research agenda focused on large language models, agentic reasoning, and the system-level capabilities that make AI genuinely useful at enterprise scale",
-     "match": "agentic",
-     "role": "Staff/Sr. Staff/Principal AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/ecd2d026-b6a8-4f3c-9af0-bc2da1ef0ee2",
-     "posted": "2026-11-12"
-    },
-    "feedback_loop": {
-     "quote": "...and execute large-scale post-training experiments using supervised fine-tuning, reinforcement learning from human feedback (RLHF), RLAIF, DPO, and emerging alignment techniques, with a focus on improving multi-step reasoning, plan...",
-     "match": "human feedback",
-     "role": "Staff/Sr. Staff/Principal AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/ecd2d026-b6a8-4f3c-9af0-bc2da1ef0ee2",
-     "posted": "2026-11-12"
-    },
-    "post_training": {
-     "quote": "The work you do here\u2014on post-training, planning, multi-step reasoning, and agentic workflows\u2014will directly shape how the next generation of enterprise AI behaves, performs, and scales",
-     "match": "post-training",
-     "role": "Staff/Sr. Staff/Principal AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/ecd2d026-b6a8-4f3c-9af0-bc2da1ef0ee2",
-     "posted": "2026-11-12"
-    },
-    "evals": {
-     "quote": "Develop scalable data synthesis and curation pipelines that generate the high-quality training signal driving model improvement, including LLM-as-judge frameworks, synthetic data generation, and adversarial dataset construction\n\n",
-     "match": "LLM-as-judge",
-     "role": "Staff/Sr. Staff/Principal AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/ecd2d026-b6a8-4f3c-9af0-bc2da1ef0ee2",
-     "posted": "2026-11-12"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "AI transformation lead (Central)",
-     "url": "https://jobs.ashbyhq.com/WRITER/bb04804e-6332-4a89-8651-b962ca529fd7",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI transformation lead (West)",
-     "url": "https://jobs.ashbyhq.com/WRITER/f27740ea-19f4-4166-8ed3-4d7bb9a870ba",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI deployment engineer (Central)",
-     "url": "https://jobs.ashbyhq.com/WRITER/6ac02771-059b-490b-960b-f5616f255b65",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior AI transformation lead (Central)",
-     "url": "https://jobs.ashbyhq.com/WRITER/02acc8ae-76ae-41c5-b5b0-f0b7d6bfd3fc",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior AI transformation lead (West)",
-     "url": "https://jobs.ashbyhq.com/WRITER/9e3b63e1-2a36-4941-9b76-90124cc9d92f",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Software engineer, generative AI (UK)",
-     "url": "https://jobs.ashbyhq.com/WRITER/b4116df9-b351-4d91-bf9f-27fb6e2811c5",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI adoption lead (West)",
-     "url": "https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Software engineer, generative AI",
-     "url": "https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior AI transformation lead (East)",
-     "url": "https://jobs.ashbyhq.com/WRITER/e3e6ddf1-2b57-4580-8564-e823d7fed763",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI transformation lead (East)",
-     "url": "https://jobs.ashbyhq.com/WRITER/993aa857-1c36-4edb-b230-fc1b49f70774",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI deployment engineer (West)",
-     "url": "https://jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior AI adoption lead (West)",
-     "url": "https://jobs.ashbyhq.com/WRITER/761a70a7-672c-4069-a451-f8bab5921d4d",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "AI deployment engineer (East)",
-     "url": "https://jobs.ashbyhq.com/WRITER/2111a9b4-8dab-4562-9692-ad7cb2c7b968",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Staff/Sr. Staff/Principal AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/ecd2d026-b6a8-4f3c-9af0-bc2da1ef0ee2",
-     "posted": "2026-11-12"
-    },
-    {
-     "title": "AI research scientist",
-     "url": "https://jobs.ashbyhq.com/WRITER/2934dd8c-cf65-4a2c-a1b4-6693772cc6a1",
-     "posted": "2026-11-12"
-    }
-   ],
-   "open_roles": 46,
-   "hf": {
-    "org": "Writer",
-    "fullname": "Writer",
-    "url": "https://huggingface.co/Writer",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 85,
-   "evidence_key": "efff723ff29d",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their enterprise agents handle multi-step reasoning and planning in agentic workflows, improved through post-training on real usage signal.",
-    "why_now": "A research scientist role posted 2026-11-12 calls for large-scale post-training experiments with SFT, RLHF, RLAIF and DPO, plus LLM-as-judge and synthetic data pipelines to generate training signal.",
-    "champion_role": "Head of AI research (owner of the Staff/Principal AI research scientist hire)",
-    "first_question": "Your post-training work is research-led. Do you plan to build the trace-to-training pipeline in-house, or would that infrastructure slow your researchers down?",
-    "evidence_ids": [
-     "feedback_loop",
-     "post_training",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Sendbird",
-   "slug": "sendbird",
-   "website": "https://sendbird.com",
-   "one_liner": "The AI agent that doesn\u2019t just support, it delights.",
-   "team_size": 300,
-   "batch": "Winter 2016",
-   "industry": "B2B -> Engineering, Product and Design",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/sendbird",
-   "board": {
-    "ats": "greenhouse",
-    "slug": "sendbird"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "AI Agent Engineer, Intern",
-     "match": "AI Agent",
-     "role": " AI Agent Engineer, Intern",
-     "url": "https://sendbird.com/careers?gh_jid=8276676002",
-     "posted": "2026-11-03"
-    },
-    "feedback_loop": {
-     "quote": "...the AI Agent's positioning and define a clear PRD Analyze customer conversations, AI agent performance, and user feedback to identify recurring issues, investigate root causes, and recommend priorities for product improvement...",
-     "match": "user feedback",
-     "role": "Forward Deployed Product Manager, Intern",
-     "url": "https://sendbird.com/careers?gh_jid=8276047002",
-     "posted": "2026-12-03"
-    },
-    "post_training": {
-     "quote": "LLMs post-trained for multi-step agent tasks, such as an assistant that builds the workflows our customers' AI agents follow",
-     "match": "post-trained",
-     "role": "Senior Machine Learning Engineer",
-     "url": "https://sendbird.com/careers?gh_jid=8949518002",
-     "posted": "2026-12-03"
-    },
-    "open_models": {
-     "quote": "Experience serving models in production with tools like vLLM, SGLang, TensorRT-LLM, Triton or ONNX Runtime",
-     "match": "vLLM",
-     "role": "Senior Machine Learning Engineer",
-     "url": "https://sendbird.com/careers?gh_jid=8949518002",
-     "posted": "2026-12-03"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": " AI Agent Engineer, Intern",
-     "url": "https://sendbird.com/careers?gh_jid=8276676002",
-     "posted": "2026-11-03"
-    },
-    {
-     "title": "Senior Machine Learning Engineer",
-     "url": "https://sendbird.com/careers?gh_jid=8949518002",
-     "posted": "2026-12-03"
-    }
-   ],
-   "open_roles": 5,
-   "hf": {
-    "org": "Sendbird",
-    "fullname": "Sendbird",
-    "url": "https://huggingface.co/Sendbird",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 80,
-   "evidence_key": "0617310251e2",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their assistant builds the multi-step workflows that customers' AI agents follow, learning from real customer conversations and agent performance.",
-    "why_now": "A December 2026 Senior Machine Learning Engineer post asks for LLMs post-trained for multi-step agent tasks and production serving with vLLM or SGLang. A product post asks staff to analyze agent performance and user feedback.",
-    "champion_role": "Engineering leader hiring the Senior Machine Learning Engineer (likely Head of AI or ML)",
-    "first_question": "For the workflow-building assistant, are you planning to build your own post-training pipeline on agent traces, or use outside tooling for that?",
-    "evidence_ids": [
-     "post_training",
-     "open_models",
-     "feedback_loop",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Sierra",
-   "website": "sierra.ai",
-   "note": "customer service agents",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "sierra"
-   },
-   "signals": {
-    "post_training": {
-     "quote": "Our work covers post-training open-weight models for specialized capabilities, new approaches to voice AI, and the benchmarks the field uses to measure agents, including \u03c4-bench.\n\nAs an Applied Research Intern, you\u2019ll join the tea...",
-     "match": "post-training",
-     "role": "Research Intern",
-     "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
-     "posted": "2026-10-31"
-    },
-    "agent_product": {
-     "quote": "ABOUT US\n\nSierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands \u2014 including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank \u2014 to transform how they serve customer...",
-     "match": "AI agents",
-     "role": "Software Engineer, Agent",
-     "url": "https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48",
-     "posted": "2026-11-24"
-    },
-    "open_models": {
-     "quote": "Our work covers post-training open-weight models for specialized capabilities, new approaches to voice AI, and the benchmarks the field uses to measure agents, including \u03c4-bench.\n\nAs an Applied Research Intern, you\u2019ll join the tea...",
-     "match": "open-weight models",
-     "role": "Research Intern",
-     "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
-     "posted": "2026-10-31"
-    },
-    "feedback_loop": {
-     "quote": "Build primitives for self improvement: Create the feedback loops, evaluation systems, memory, signals, and decisioning infrastructure that help long-running agents learn from outcomes and improve over time.\n\n",
-     "match": "feedback loops",
-     "role": "Software Engineer, Horizon",
-     "url": "https://jobs.ashbyhq.com/Sierra/0dfe7805-aa81-4b8c-88e0-f93a7f80ecee",
-     "posted": "2026-10-22"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Research Engineer, Applied Research",
-     "url": "https://jobs.ashbyhq.com/Sierra/ddae4a0c-2f6c-4cc3-80aa-da74a0dd667a",
-     "posted": "2026-10-05"
-    },
-    {
-     "title": "Research Intern",
-     "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
-     "posted": "2026-10-31"
-    }
-   ],
-   "open_roles": 122,
-   "hf": null,
-   "score": 80,
-   "evidence_key": "26b8298429b2",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "Post-trained open-weight models that make their customer-facing service agents resolve conversations better, learning from outcomes over time.",
-    "why_now": "An October 2026 research post says the team already post-trains open-weight models and builds \u03c4-bench. A Horizon engineering post asks for feedback loops and evaluation systems so agents learn from outcomes.",
-    "champion_role": "Research Engineer, Applied Research lead (head of Applied Research)",
-    "first_question": "Your applied research team already post-trains open-weight models; which parts of that pipeline would you never hand to an outside platform, and why?",
-    "evidence_ids": [
-     "post_training",
-     "open_models",
-     "feedback_loop",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "AssemblyAI",
-   "slug": "assemblyai",
-   "website": "https://www.assemblyai.com",
-   "one_liner": "The best way to build Voice AI apps",
-   "team_size": 65,
-   "batch": "Summer 2017",
-   "industry": "B2B -> Infrastructure",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/assemblyai",
-   "board": {
-    "ats": "greenhouse",
-    "slug": "assemblyai"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "You do need to be someone who uses AI agents to do technical work you couldn't have done alone a few years ago",
-     "match": "AI agents",
-     "role": "Forward Deployed Engineer, Onboarding",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4759840005",
-     "posted": "2026-12-03"
-    },
-    "evals": {
-     "quote": "...ers once AssemblyAI is selected, and stay close through launch Help build the enterprise technical playbook: evaluation frameworks, reference architectures, and templates the team can reuse What you'll need Significant experience...",
-     "match": "evaluation frameworks",
-     "role": "Enterprise Applied AI Engineer",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4752670005",
-     "posted": "2026-11-30"
-    },
-    "post_training": {
-     "quote": "The team trains, fine-tunes, and analyzes these models, and builds the tooling to do that at scale",
-     "match": "fine-tunes",
-     "role": "Senior Researcher",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4729671005",
-     "posted": "2026-11-30"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Applied AI Engineer",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4752669005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Digital Native AI Account Executive",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4744907005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Digital Native AI Account Executive",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4744900005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Digital Native AI Account Executive",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4743063005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Enterprise Applied AI Engineer",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4752670005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Senior Analytics Engineer, AI & Agents",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4758154005",
-     "posted": "2026-11-30"
-    },
-    {
-     "title": "Senior Researcher",
-     "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4729671005",
-     "posted": "2026-11-30"
-    }
-   ],
-   "open_roles": 17,
-   "hf": {
-    "org": "AssemblyAI",
-    "fullname": "AssemblyAI",
-    "url": "https://huggingface.co/AssemblyAI",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 75,
-   "evidence_key": "4253675d4d2f",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their voice AI models handle real customer audio, using the evaluations their enterprise team builds and the fine-tuning their researchers run.",
-    "why_now": "A Senior Researcher post from late November says the team trains and fine-tunes models and builds the tooling to do that at scale. An enterprise role posted the same day is building reusable evaluation frameworks.",
-    "champion_role": "Head of Research (lead of the team hiring the Senior Researcher)",
-    "first_question": "Your research team builds its own fine-tuning tooling at scale. Which parts of that pipeline would you never hand to an outside platform?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Cambio",
-   "slug": "cambio-2",
-   "website": "https://www.cambio.ai/",
-   "one_liner": "AI-native commercial real estate operations",
-   "team_size": 60,
-   "batch": "Summer 2022",
-   "industry": "Real Estate and Construction",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/cambio-2",
-   "board": {
-    "ats": "ashby",
-    "slug": "cambio"
-   },
-   "signals": {
-    "post_training": {
-     "quote": "Hands-on experience with LLMs/generative AI (prompting, fine-tuning, or RAG)\n\n",
-     "match": "fine-tuning",
-     "role": "AI Engineer",
-     "url": "https://jobs.ashbyhq.com/cambio/6533655d-d73d-48cf-9e69-e3380954a66b",
-     "posted": "2026-08-25"
-    },
-    "evals": {
-     "quote": "Design and run evals to measure and improve model/feature quality\n\n",
-     "match": "evals",
-     "role": "AI Engineer",
-     "url": "https://jobs.ashbyhq.com/cambio/6533655d-d73d-48cf-9e69-e3380954a66b",
-     "posted": "2026-08-25"
-    },
-    "agent_product": {
-     "quote": "Agentic Foundation",
-     "match": "Agentic",
-     "role": "Senior Product Manager - Agentic Foundation",
-     "url": "https://jobs.ashbyhq.com/cambio/dfdb0559-954d-4539-a340-159957736ad3",
-     "posted": "2026-11-18"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "AI Engineer",
-     "url": "https://jobs.ashbyhq.com/cambio/6533655d-d73d-48cf-9e69-e3380954a66b",
-     "posted": "2026-08-25"
-    }
-   ],
-   "open_roles": 7,
-   "hf": {
-    "org": "Cambio",
-    "fullname": "Sailing Cambio",
-    "url": "https://huggingface.co/Cambio",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
-   "score": 75,
-   "evidence_key": "e308576b03c2",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How their agents carry out commercial real estate operations tasks, measured against the evals their AI Engineer is asked to build.",
-    "why_now": "An August AI Engineer post asks for designing evals to improve model quality and lists fine-tuning as a relevant skill. A November post hires a Senior Product Manager for an Agentic Foundation.",
-    "champion_role": "Senior Product Manager - Agentic Foundation, alongside whoever leads the AI Engineer hire",
-    "first_question": "When your evals show an agent falling short, do you fix it with prompts and RAG, or do you plan to fine-tune models yourselves?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Hex",
-   "website": "hex.tech",
-   "note": "data agents",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "hex"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "...ubhub/, Anthropic, and Gamma love Hex https://www.g2.com/products/hex-tech-hex/reviews for our beautiful UI, agentic superpowers, and boundless flexibility.\n\nHex has raised over $100M from leading investors like Sequoia, a16z, Sno...",
-     "match": "agentic",
-     "role": "Engineering Director, Agent & Analytics",
-     "url": "https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777",
-     "posted": "2026-12-03"
-    },
-    "post_training": {
-     "quote": "Build run real research experiments to solve business problems, making use of modern and classical AI/ML techniques, tackling problems such as post-training, continuous learning, and agent self-improvement\n\n",
-     "match": "post-training",
-     "role": "AI Engineer Intern",
-     "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
-     "posted": "2026-10-12"
-    },
-    "evals": {
-     "quote": "Contribute to research infrastructure including evals, production monitoring, training pipelines, and more\n\n",
-     "match": "evals",
-     "role": "AI Engineer Intern",
-     "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
-     "posted": "2026-10-12"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "AI Engineer Intern",
-     "url": "https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
-     "posted": "2026-10-12"
-    },
-    {
-     "title": "Engineering Director, AI Engineering",
-     "url": "https://jobs.ashbyhq.com/hex/1377177b-5b95-4653-8d5b-17de7e14513a",
-     "posted": "2026-10-07"
-    }
-   ],
-   "open_roles": 32,
-   "hf": null,
-   "score": 75,
-   "evidence_key": "b9e8c3114c8c",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How Hex's data agent completes analytics work, improving continuously from production use rather than staying fixed.",
-    "why_now": "An October 2026 posting lists post-training, continuous learning and agent self-improvement as active problems, alongside evals and training pipelines. An Engineering Director, AI Engineering role opened the same week.",
-    "champion_role": "Engineering Director, AI Engineering",
-    "first_question": "For agent self-improvement and continuous learning, do you plan to build the training pipeline in-house, and what would make you consider an external platform?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Salient",
-   "slug": "salient",
-   "website": "https://www.trysalient.com",
-   "one_liner": "AI Servicing for Auto Lenders",
-   "team_size": 40,
-   "batch": "Winter 2023",
-   "industry": "B2B",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/salient",
-   "board": {
-    "ats": "ashby",
-    "slug": "salient"
-   },
-   "signals": {
-    "evals": {
-     "quote": "Develop evals, harnesses, and monitoring that reflect real borrower conversations, not just clean benchmarks.\n\n",
-     "match": "evals",
-     "role": "Member of Technical Staff, Applied AI \u2013 Speech",
-     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
-     "posted": "2026-11-11"
-    },
-    "agent_product": {
-     "quote": "ABOUT US\n\nSalient builds AI agents for regulated financial services",
-     "match": "AI agents",
-     "role": "Product Manager, Flyn",
-     "url": "https://jobs.ashbyhq.com/salient/da38c4cf-8a45-4af6-9a95-c4ba1a3f07e1",
-     "posted": "2026-12-01"
-    },
-    "post_training": {
-     "quote": "Experience post-training or adapting language models for voice agents, and building evals that predict production quality.\n\n",
-     "match": "post-training",
-     "role": "Member of Technical Staff, Applied AI \u2013 Speech",
-     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
-     "posted": "2026-11-11"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Lead Product Manager, Voice AI",
-     "url": "https://jobs.ashbyhq.com/salient/97f492e7-959c-439e-8271-3101ecadd972",
-     "posted": "2026-09-25"
-    },
-    {
-     "title": "Member of Technical Staff, Applied AI \u2013 Speech",
-     "url": "https://jobs.ashbyhq.com/salient/3bf87df8-c59e-4a39-b0df-805f0780841b",
-     "posted": "2026-11-11"
-    }
-   ],
-   "open_roles": 8,
-   "hf": null,
-   "score": 75,
-   "evidence_key": "bd78008b6c7d",
-   "brief": {
-    "fit": "strong",
-    "what_they_would_train": "How their voice agent handles real borrower servicing conversations for auto lenders, such as payment and account calls.",
-    "why_now": "A November 2026 Applied AI \u2013 Speech posting asks for experience post-training language models for voice agents and building evals and harnesses that reflect real borrower conversations.",
-    "champion_role": "Member of Technical Staff, Applied AI \u2013 Speech (likely reporting to the head of Applied AI)",
-    "first_question": "When your new speech hire starts post-training voice models, do you plan to build the training and eval pipeline in-house or use existing tooling?",
-    "evidence_ids": [
-     "post_training",
-     "evals",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Lovable",
-   "website": "lovable.dev",
-   "note": "app builder",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "lovable"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "Worked on agentic AI systems or built with LLMs before\n\n",
-     "match": "agentic",
-     "role": "Staff Software Engineer, Enterprise",
-     "url": "https://jobs.ashbyhq.com/lovable/a3984ab8-067f-45c4-a644-a2f60c9ed697",
-     "posted": "2026-11-17"
-    },
-    "feedback_loop": {
-     "quote": "Run a tight feedback loop with chargebacks, support, and trust & safety to label, learn, and re-deploy weekly.\n\n",
-     "match": "feedback loop",
-     "role": "Trust & Safety Engineer",
-     "url": "https://jobs.ashbyhq.com/lovable/13c2f37b-a60c-4601-993b-88baac9cbdfc",
-     "posted": "2026-10-31"
-    },
-    "post_training": {
-     "quote": "Build and maintain the visual system as something machines can execute against: style references, fine-tunes/LoRAs, prompt libraries, not just a static guidelines deck\n\n",
-     "match": "fine-tunes",
-     "role": "Brand Designer, AI & Ops",
-     "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75",
-     "posted": "2026-08-06"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Brand Designer, AI & Ops",
-     "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75",
-     "posted": "2026-08-06"
-    },
-    {
-     "title": "Member of Technical Staff, Applied AI (Marketing)",
-     "url": "https://jobs.ashbyhq.com/lovable/5757fd07-a192-4986-8cdc-1cded652d49d",
-     "posted": "2026-10-05"
-    },
-    {
-     "title": "AI-Led Scaled Customer Success Manager",
-     "url": "https://jobs.ashbyhq.com/lovable/3944f55e-910f-4248-ba28-2c1e6143eb28",
-     "posted": "2026-10-28"
-    }
-   ],
-   "open_roles": 56,
-   "hf": null,
-   "score": 65,
-   "evidence_key": "99a4d53be3bb",
-   "brief": {
-    "fit": "weak",
-    "what_they_would_train": "How their trust and safety models flag abuse, retrained weekly on labels from chargebacks, support and trust and safety reviews.",
-    "why_now": "An October trust and safety post asks for a weekly label, learn and re-deploy loop. An August design post mentions fine-tunes and LoRAs, but neither shows training of their core agent.",
-    "champion_role": "Engineering lead over Trust & Safety (no reporting line is stated in the posts)",
-    "first_question": "Your trust and safety team relabels and redeploys weekly; is that retraining pipeline built in-house, and would you extend it to your app-building agent?",
-    "evidence_ids": [
-     "feedback_loop",
-     "post_training",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Artisan",
-   "website": "artisan.co",
-   "note": "sales agents",
-   "source": "seed list",
-   "board": {
-    "ats": "ashby",
-    "slug": "artisan"
-   },
-   "signals": {
-    "post_training": {
-     "quote": "...h urgency and care.\n\n\nUSEFUL ADDITIONAL EXPERIENCE\n\nDepth in agent memory and retrieval, skill acquisition, reinforcement learning or post-training, trajectory datasets, sandboxed execution, distributed systems, inference optimiza...",
-     "match": "reinforcement learning",
-     "role": "Staff AI Engineer - Agent Architecture & Behavior",
-     "url": "https://jobs.ashbyhq.com/artisan/4e533b35-d89d-4801-89d2-a77f8b4d5290",
-     "posted": "2026-09-13"
-    },
-    "agent_product": {
-     "quote": "US visa sponsorship available.\n\n\nBUILD SOMETHING NEW AT THE FRONTIER OF APPLIED AI\n\nAt Artisan, we're working on a new, ambitious project that will push the boundaries of what agentic AI can do",
-     "match": "agentic",
-     "role": "Staff AI Engineer - Agent Architecture & Behavior",
-     "url": "https://jobs.ashbyhq.com/artisan/4e533b35-d89d-4801-89d2-a77f8b4d5290",
-     "posted": "2026-09-13"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Staff AI Engineer - Agent Architecture & Behavior",
-     "url": "https://jobs.ashbyhq.com/artisan/4e533b35-d89d-4801-89d2-a77f8b4d5290",
-     "posted": "2026-09-13"
-    }
-   ],
-   "open_roles": 4,
-   "hf": null,
-   "score": 55,
-   "evidence_key": "5c72217c8412",
-   "brief": {
-    "fit": "possible",
-    "what_they_would_train": "How the agent in their new agentic project behaves and acquires skills, trained on its own trajectory datasets.",
-    "why_now": "A Staff AI Engineer role for a new agentic project, posted September 2026, lists reinforcement learning, post-training and trajectory datasets as useful experience. This suggests the agent architecture is being designed now.",
-    "champion_role": "Head of AI or CTO overseeing the new agentic project (reporting line not stated in the post)",
-    "first_question": "For the new agentic project, do you plan to build your own post-training pipeline on agent trajectories, or use an existing platform?",
-    "evidence_ids": [
-     "post_training",
-     "agent_product"
-    ]
-   }
-  },
-  {
-   "name": "Confido",
-   "slug": "confido",
-   "website": "https://www.confidotech.com",
-   "one_liner": "AI-enabled financial automation and intelligence for CPG Brands",
-   "team_size": 65,
-   "batch": "Summer 2021",
-   "industry": "B2B -> Finance and Accounting",
-   "source": "yc",
-   "yc_url": "https://www.ycombinator.com/companies/confido",
-   "board": {
-    "ats": "ashby",
-    "slug": "confido"
-   },
-   "signals": {
-    "agent_product": {
-     "quote": "Define and maintain core metrics in the semantic layer so reporting holds up for people and AI agents\n\n",
-     "match": "AI agents",
-     "role": "Finance Data Analyst",
-     "url": "https://jobs.ashbyhq.com/confido/50c22a78-47d1-4c7d-a05c-deaa4912e824",
-     "posted": "2026-11-04"
-    },
-    "evals": {
-     "quote": "Design agentic workflows that retrieve and reason over fragmented enterprise systems, with the eval harnesses and guardrails to run them in production\n\n",
-     "match": "eval",
-     "role": "Applied AI/ML Engineer",
-     "url": "https://jobs.ashbyhq.com/confido/3a95d866-2e8f-432a-927d-8679386cefe2",
-     "posted": "2026-08-14"
-    },
-    "feedback_loop": {
-     "quote": "Cross-Functional Feedback Loop\n   \n",
-     "match": "Feedback Loop",
-     "role": "Solution Engineer, Partners & Alliances ",
-     "url": "https://jobs.ashbyhq.com/confido/81ea38b0-6d3e-4213-bcec-d248323e2dff",
-     "posted": "2026-12-02"
-    }
-   },
-   "ml_roles": [
-    {
-     "title": "Applied AI/ML Engineer",
-     "url": "https://jobs.ashbyhq.com/confido/3a95d866-2e8f-432a-927d-8679386cefe2",
-     "posted": "2026-08-14"
-    }
-   ],
-   "open_roles": 25,
-   "hf": {
-    "org": "Confido",
-    "fullname": "Confido",
-    "url": "https://huggingface.co/Confido",
-    "recent_models": 0,
-    "post_training_models": [],
-    "post_training_count": 0
-   },
    "score": 45,
-   "evidence_key": "0cdf19701d56",
+   "evidence_key": "2713e0d9fd8e",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their finance agents retrieve and reason over fragmented enterprise systems to produce reliable answers for CPG brand finance teams.",
-    "why_now": "The Applied AI/ML Engineer post calls for production agentic workflows with eval harnesses and guardrails. A November post adds work on core metrics so reporting holds up for AI agents.",
-    "champion_role": "CTO or Head of AI (no reporting line stated; the Applied AI/ML Engineer role likely reports there)",
-    "first_question": "When your eval harness flags agent failures on enterprise data, do you plan to fix them with prompts and guardrails or by training your own model?",
+    "what_they_would_train": "How their contact center AI agent handles customer conversations, including voice interactions, using traces from live deployments.",
+    "why_now": "Recent posts show many AI agent roles in deployment, voice and QA, and mention evals and guardrails, but none describe in-house model training yet.",
+    "champion_role": "Head of AI or VP of Engineering (inferred; no reporting line in the evidence)",
+    "first_question": "When your deployed agents miss in production, do you fix it with prompts and guardrails, or are you planning to train models on those conversations yourselves?",
     "evidence_ids": [
+     "agent_product",
      "evals",
-     "agent_product"
+     "feedback_loop"
     ]
    }
   },
@@ -2335,7 +1447,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Turn the team\u2019s best work into reusable resources, using AI agents and automation to keep them current, organised and easy to find.\n\nGet the Team Ready for Every Release\n\n",
+     "quote": "Turn the team\u2019s best work into reusable resources, using AI agents and automation to keep them current, organised and easy to find.\n",
      "match": "AI agents",
      "role": "Applied AI Specialist, Legal Engineering",
      "url": "https://jobs.ashbyhq.com/legora/1b2e302c-2f65-4d7a-8070-46d241f108cd",
@@ -2349,7 +1461,7 @@
      "posted": "2026-11-17"
     },
     "feedback_loop": {
-     "quote": "...l activity, using data to report on performance and optimize daily efforts.\n\nShare Field Insights: Act as a feedback loop, sharing insights and trends from cloud partners back with our Product and Marketing teams to improve positi...",
+     "quote": "Share Field Insights: Act as a feedback loop, sharing insights and trends from cloud partners back with our Product and Marketing teams to improve positioning.\n",
      "match": "feedback loop",
      "role": "Partner Manager, Cloud & AI Partnerships",
      "url": "https://jobs.ashbyhq.com/legora/ddbb7481-f5d5-497a-9956-2742da68fe2d",
@@ -2393,16 +1505,16 @@
      "posted": "2026-10-30"
     }
    ],
-   "open_roles": 245,
+   "open_roles": 244,
    "hf": null,
    "score": 45,
-   "evidence_key": "6d0ab0c0b126",
+   "evidence_key": "ba957b422526",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their legal research assistant answers research questions, using the evals and corrections their Technical Legal Engineers produce.",
-    "why_now": "Two Technical Legal Engineer - Evals roles, one focused on Legal Research, were posted on 2026-11-17, so they are building eval capacity now. No model training roles appear yet.",
-    "champion_role": "Head of Legal Engineering or the lead the Technical Legal Engineer - Evals roles report to (not stated in the posts)",
-    "first_question": "When legal research answers fail your evals, how do you fix them today: prompt changes, switching vendor models, or training your own?",
+    "what_they_would_train": "How their legal research model answers questions, measured against the evals their Technical Legal Engineers are being hired to build.",
+    "why_now": "Two Technical Legal Engineer - Evals roles, one for Legal Research, were posted 2026-11-17, and an agent-focused Applied AI role followed 2026-11-26. No training or post-training roles appear yet.",
+    "champion_role": "Head of AI or CTO (inferred; no reporting line appears in the evidence)",
+    "first_question": "When your legal research evals surface failures, how do you fix them today: prompt changes, switching vendor models, or training models yourselves?",
     "evidence_ids": [
      "evals",
      "agent_product"
@@ -2425,21 +1537,21 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Experience using LLMs or AI agents to automate workflows (prompt engineering, API integration, tool use).\n\n\n\n\nBENEFITS\n\n",
+     "quote": "Experience using LLMs or AI agents to automate workflows (prompt engineering, API integration, tool use).\n",
      "match": "AI agents",
      "role": "Senior Software Engineer, Internal Tools",
      "url": "https://jobs.ashbyhq.com/metriport/aeab934e-3b36-4ba1-9dd0-b98befebb39d",
      "posted": "2026-10-07"
     },
     "evals": {
-     "quote": "Standing up our ML infrastructure: training and inference pipelines, experiment tracking, model versioning, and evals so that every model we ship is measurable, debuggable, reliable.\n\n",
+     "quote": "Standing up our ML infrastructure: training and inference pipelines, experiment tracking, model versioning, and evals so that every model we ship is measurable, debuggable, reliable.\n",
      "match": "evals",
      "role": "Senior AI/ML Engineer",
      "url": "https://jobs.ashbyhq.com/metriport/855fdc5a-e08a-4496-947c-79b9ec804af7",
      "posted": "2026-11-24"
     },
     "feedback_loop": {
-     "quote": "Join weekly syncs to update the team on how customers are doing, raise anything that needs addressing, and discuss where customer feedback fits into what we're building.\n\n",
+     "quote": "Join weekly syncs to update the team on how customers are doing, raise anything that needs addressing, and discuss where customer feedback fits into what we're building.\n",
      "match": "customer feedback",
      "role": "Senior Implementation Engineer",
      "url": "https://jobs.ashbyhq.com/metriport/c082def6-0ad8-4ebc-b367-61f90fed8d83",
@@ -2456,13 +1568,13 @@
    "open_roles": 14,
    "hf": null,
    "score": 45,
-   "evidence_key": "723047f59d6f",
+   "evidence_key": "0c0751418bdc",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "Likely the models they ship on healthcare data, improving output quality as measured by the evals their new AI/ML engineer will build.",
-    "why_now": "A Senior AI/ML Engineer posting from 2026-11-24 calls for standing up training and inference pipelines, experiment tracking, model versioning and evals. That suggests the infrastructure choices are being made this quarter.",
-    "champion_role": "Hiring manager for the Senior AI/ML Engineer, likely the CTO or head of engineering (no reporting line given)",
-    "first_question": "Do you expect your new AI/ML engineer to build training and eval pipelines from scratch, or to adopt a platform and focus on the models?",
+    "what_they_would_train": "The models Metriport ships on its healthcare data platform, improved against the evals its new ML infrastructure is meant to produce.",
+    "why_now": "A Senior AI/ML Engineer post from November 2026 says they are standing up training and inference pipelines, experiment tracking, model versioning and evals. That means tooling choices are being made now.",
+    "champion_role": "CTO (inferred; no reporting line in the evidence)",
+    "first_question": "As you stand up training pipelines and evals, do you plan to build post-training on open-weight models in-house, or use a platform for that layer?",
     "evidence_ids": [
      "evals",
      "agent_product"
@@ -2487,7 +1599,7 @@
      "posted": "2026-11-25"
     },
     "agent_product": {
-     "quote": "Staff Software Engineer, AI Agents",
+     "quote": "taff Software Engineer, AI Agents",
      "match": "AI Agents",
      "role": "Staff Software Engineer, AI Agents",
      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de",
@@ -2526,13 +1638,13 @@
    "open_roles": 136,
    "hf": null,
    "score": 45,
-   "evidence_key": "1de7bc7d9ef4",
+   "evidence_key": "8d01549ee374",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How Notion's workspace agents carry out user tasks, using eval results and customer feedback as the training signal.",
-    "why_now": "A Staff AI Agents role posted 2026-11-25 says they decide what to build using evals and customer feedback. That loop exists, but no posts mention post-training or RL yet.",
-    "champion_role": "Head of AI",
-    "first_question": "When evals or customer feedback show the agent getting something wrong, how do you fix it today, and have you considered training models yourselves?",
+    "what_they_would_train": "How Notion's workspace agents choose and carry out actions so outputs match what evals and customer feedback reward.",
+    "why_now": "A Staff Software Engineer, AI Agents role posted 2026-11-25 says the team decides what to build using evals and customer feedback, but no post mentions training models yet.",
+    "champion_role": "Head of AI or engineering lead for AI Agents (inferred; no reporting line in the evidence)",
+    "first_question": "When evals or customer feedback show your agents failing, do you fix it with prompts and harness changes, or have you considered training models yourselves?",
     "evidence_ids": [
      "evals",
      "agent_product",
@@ -2558,7 +1670,7 @@
      "posted": "2026-09-11"
     },
     "agent_product": {
-     "quote": "AI Agent Experience Designer",
+     "quote": "I Agent Experience Designer",
      "match": "AI Agent",
      "role": "AI Agent Experience Designer",
      "url": "https://www.observe.ai/position?gh_jid=5389451008",
@@ -2594,17 +1706,17 @@
     "post_training_count": 0
    },
    "score": 45,
-   "evidence_key": "7c0f9a4a1d17",
+   "evidence_key": "1d73cb3403e5",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their contact center voice agents handle customer calls, learning from transcripts, analytics and customer feedback across client deployments.",
-    "why_now": "September 2026 posts show them building client-facing agent deployments with evaluation frameworks and refining agents from transcripts and feedback, but no model training roles appear yet.",
-    "champion_role": "Head of AI or VP of Engineering (not named in the evidence; the posted roles are client-facing agent engineering and design)",
-    "first_question": "When transcripts show an agent failing on calls, do you fix it only through prompts and workflows, or have you considered training the underlying model?",
+    "what_they_would_train": "How their contact center voice agents handle customer calls, learning from transcripts, analytics and customer feedback across deployments.",
+    "why_now": "September 2026 posts hire people to build and deploy AI agents with evaluation frameworks and to refine agent experience from transcripts and customer feedback. Neither post mentions model training yet.",
+    "champion_role": "Head of AI or VP of Engineering (inferred; no reporting line appears in the evidence)",
+    "first_question": "When transcripts show an agent failing on calls, do you fix it with prompts and workflows, or do you plan to tune models yourselves?",
     "evidence_ids": [
      "evals",
-     "agent_product",
-     "feedback_loop"
+     "feedback_loop",
+     "agent_product"
     ]
    }
   },
@@ -2675,13 +1787,13 @@
    "open_roles": 11,
    "hf": null,
    "score": 45,
-   "evidence_key": "b00b08ba510a",
+   "evidence_key": "69be4e8a413a",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their lending AI agents perform on real-world calls, learning from gaps found in test calls and approved fixes.",
-    "why_now": "Prodigal posted five agent deployment and applied AI roles between August and October 2026. The posts describe a manual test, brief, retest loop and tuning through prompts, RAG and evals, with no model training mentioned.",
-    "champion_role": "Head of Agent Engineering (not named in the posts; AI Deployment Lead is the closest listed role)",
-    "first_question": "When test calls expose agent gaps, would you want those fixes to retrain the model, and would your Agent Engineers build that pipeline themselves?",
+    "what_they_would_train": "How their lending AI agents handle real customer calls, using test-call gaps and approvals from deployment leads as training signal.",
+    "why_now": "October posts show they test agent calls against real-world conditions, run a test-retest feedback loop with Agent Engineers, and build evaluation frameworks. None of the posts mention model training yet.",
+    "champion_role": "Head of AI or VP of Engineering (inferred; no reporting line appears in the evidence)",
+    "first_question": "When deployment leads find gaps in test calls, how do fixes reach the agent today, and have you considered training the model on them?",
     "evidence_ids": [
      "agent_product",
      "feedback_loop",
@@ -2705,21 +1817,21 @@
    },
    "signals": {
     "evals": {
-     "quote": "...cal integrity.\n\nWe're looking for a Product Manager who can personally drive that transformation \u2014 designing evals, building authoring and quality workflows, connecting generation to learner outcomes, and raising execution quality...",
+     "quote": "We're looking for a Product Manager who can personally drive that transformation \u2014 designing evals, building authoring and quality workflows, connecting generation to learner outcomes, and raising execution quality across every te...",
      "match": "evals",
      "role": "Product Manager - AI Content Generation",
      "url": "https://jobs.ashbyhq.com/speak/88b810f3-aa10-4e9e-9dbc-163f2ad40f20",
      "posted": "2026-10-01"
     },
     "feedback_loop": {
-     "quote": "...ng transformation: moving beyond using AI to code faster and toward designing the systems, environments, and feedback loops that enable agents to work with increasing autonomy and quality...",
+     "quote": "You'll also help lead Speak's agentic engineering transformation: moving beyond using AI to code faster and toward designing the systems, environments, and feedback loops that enable agents to work with increasing autonomy and quality",
      "match": "feedback loops",
      "role": "Infra & Platform Engineer",
      "url": "https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a",
      "posted": "2026-11-23"
     },
     "agent_product": {
-     "quote": "We\u2019re looking for an engineer with deep security expertise who can build agentic workflows to remediate issues automatically and surface uncertain cases for review.\n\nSpeak handles voice recordings, conversation data, and payments...",
+     "quote": "We\u2019re looking for an engineer with deep security expertise who can build agentic workflows to remediate issues automatically and surface uncertain cases for review.\n",
      "match": "agentic",
      "role": "Security Engineer",
      "url": "https://jobs.ashbyhq.com/speak/72f49e30-a0bc-4081-bcfe-16bdd7181ccc",
@@ -2743,16 +1855,17 @@
     "post_training_count": 0
    },
    "score": 45,
-   "evidence_key": "4aa1d374fe5d",
+   "evidence_key": "eefe53928b11",
    "brief": {
     "fit": "possible",
-    "what_they_would_train": "How their content generation model writes lesson material that passes quality evals and improves learner outcomes.",
-    "why_now": "An October 2026 posting seeks a PM to design evals and connect generation to learner outcomes, and a November 2026 posting describes building feedback loops so agents work with more autonomy and quality.",
-    "champion_role": "Leader of AI Content Generation (hiring manager for the Product Manager - AI Content Generation role)",
-    "first_question": "When your content generation evals flag weak lessons, do you plan to fix that through prompts, or by training a model on those corrections yourselves?",
+    "what_they_would_train": "How their content-generation model writes lesson material that passes quality evals and improves measured learner outcomes.",
+    "why_now": "An October 2026 post seeks a PM to design evals for AI content generation, and November 2026 posts describe building feedback loops and agentic workflows. No model training work appears yet.",
+    "champion_role": "Head of AI or VP of Engineering (inferred; no reporting line in the evidence)",
+    "first_question": "When your content evals flag weak lessons, do you plan to fix that with prompting, or by fine-tuning a model yourselves?",
     "evidence_ids": [
      "evals",
-     "feedback_loop"
+     "feedback_loop",
+     "agent_product"
     ]
    }
   },
@@ -2767,7 +1880,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "A conversation about AI agents taking on larger parts of work and how teams collaborate with them.\n\n",
+     "quote": "A conversation about AI agents taking on larger parts of work and how teams collaborate with them.\n",
      "match": "AI agents",
      "role": "Product Marketer",
      "url": "https://jobs.ashbyhq.com/dust/82e73c53-f4e8-4d5f-a383-d64b1a639b88",
@@ -2781,7 +1894,7 @@
      "posted": "2026-10-23"
     },
     "feedback_loop": {
-     "quote": "Establish a consistent feedback loop between qualitative insights and product and GTM decisions\n\n",
+     "quote": "Establish a consistent feedback loop between qualitative insights and product and GTM decisions\n",
      "match": "feedback loop",
      "role": "User Researcher",
      "url": "https://jobs.ashbyhq.com/dust/1b1832f6-0b28-472e-95c4-3ffe6a9ffa7c",
@@ -2808,8 +1921,68 @@
    "open_roles": 27,
    "hf": null,
    "score": 40,
-   "evidence_key": "31c493da6475",
+   "evidence_key": "01e83aaa29b6",
    "brief": null
+  },
+  {
+   "name": "Cambio",
+   "slug": "cambio-2",
+   "website": "https://www.cambio.ai/",
+   "one_liner": "AI-native commercial real estate operations",
+   "team_size": 60,
+   "batch": "Summer 2022",
+   "industry": "Real Estate and Construction",
+   "source": "yc",
+   "yc_url": "https://www.ycombinator.com/companies/cambio-2",
+   "board": {
+    "ats": "ashby",
+    "slug": "cambio"
+   },
+   "signals": {
+    "evals": {
+     "quote": "Design and run evals to measure and improve model/feature quality\n",
+     "match": "evals",
+     "role": "AI Engineer",
+     "url": "https://jobs.ashbyhq.com/cambio/6533655d-d73d-48cf-9e69-e3380954a66b",
+     "posted": "2026-08-25"
+    },
+    "agent_product": {
+     "quote": "Agentic Foundation",
+     "match": "Agentic",
+     "role": "Senior Product Manager - Agentic Foundation",
+     "url": "https://jobs.ashbyhq.com/cambio/dfdb0559-954d-4539-a340-159957736ad3",
+     "posted": "2026-11-18"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "AI Engineer",
+     "url": "https://jobs.ashbyhq.com/cambio/6533655d-d73d-48cf-9e69-e3380954a66b",
+     "posted": "2026-08-25"
+    }
+   ],
+   "open_roles": 7,
+   "hf": {
+    "org": "Cambio",
+    "fullname": "Sailing Cambio",
+    "url": "https://huggingface.co/Cambio",
+    "recent_models": 0,
+    "post_training_models": [],
+    "post_training_count": 0
+   },
+   "score": 35,
+   "evidence_key": "a29176d62dd6",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their agents carry out commercial real estate operations tasks, scored against the evals their AI Engineer designs and runs.",
+    "why_now": "An AI Engineer post asks for evals to measure and improve model quality. A November Senior Product Manager role for an Agentic Foundation suggests they are now building shared agent infrastructure.",
+    "champion_role": "CTO or Head of AI (inferred; no reporting line appears in the evidence)",
+    "first_question": "When your evals show an agent falling short, do you fix it with prompts and retrieval, or have you considered training models yourselves?",
+    "evidence_ids": [
+     "evals",
+     "agent_product"
+    ]
+   }
   },
   {
    "name": "Handoff",
@@ -2858,8 +2031,18 @@
     "post_training_count": 0
    },
    "score": 35,
-   "evidence_key": "701221f9ae57",
-   "brief": null
+   "evidence_key": "695473f5b537",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their remodeling estimator agent uses tools and project context to produce accurate estimates for remodelers.",
+    "why_now": "An open AI Engineer role will own core AI metrics and test changes against evals and real traffic, and a Head of Product post covers measuring agent quality with evals. No training work is mentioned.",
+    "champion_role": "AI Engineer for now; Head of Product shapes agent quality. A CTO or VP Engineering owning the decision is inferred, not stated.",
+    "first_question": "When evals show the estimator agent getting something wrong, how do you fix it today, and have you considered fine-tuning a model yourselves?",
+    "evidence_ids": [
+     "evals",
+     "agent_product"
+    ]
+   }
   },
   {
    "name": "PolyAI",
@@ -2879,7 +2062,7 @@
      "posted": "2026-11-24"
     },
     "agent_product": {
-     "quote": "Forward Deployed Engineer, Agentic AI",
+     "quote": "orward Deployed Engineer, Agentic AI",
      "match": "Agentic",
      "role": "Forward Deployed Engineer, Agentic AI",
      "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5032627101",
@@ -2903,8 +2086,18 @@
     "post_training_count": 0
    },
    "score": 35,
-   "evidence_key": "777ec091d8a9",
-   "brief": null
+   "evidence_key": "4f8360c928e2",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their voice agents use tools and complete customer conversations in production, judged against the evals their engineers already build.",
+    "why_now": "A November 2026 posting seeks a Forward Deployed Engineer who has shipped LLM agents in production with tool use and evals. The posts show no model training work yet.",
+    "champion_role": "Head of AI or VP of Engineering (inferred; no reporting line appears in the evidence)",
+    "first_question": "When your deployed voice agents fail an eval, do you fix it with prompts and tooling, or would you want to retrain the model yourselves?",
+    "evidence_ids": [
+     "evals",
+     "agent_product"
+    ]
+   }
   },
   {
    "name": "Relevance AI",
@@ -2917,14 +2110,14 @@
    },
    "signals": {
     "evals": {
-     "quote": "AI engineering (coding agents, loops, eval) is a core part of every engineer's workflow.\n\n",
+     "quote": "AI engineering (coding agents, loops, eval) is a core part of every engineer's workflow.\n",
      "match": "eval",
      "role": "Senior AI Platform Engineer",
      "url": "https://jobs.ashbyhq.com/relevanceai/cfc7da1e-7e0a-488a-a39c-26536baeefba",
      "posted": "2026-10-09"
     },
     "agent_product": {
-     "quote": "...ding the home of the AI workforce.\n\nOur mission is simple: empower every team to delegate meaningful work to AI agents that think, act, and collaborate like experts.\n\nWith Relevance AI, anyone can create and manage intelligent age...",
+     "quote": "Our mission is simple: empower every team to delegate meaningful work to AI agents that think, act, and collaborate like experts.\n",
      "match": "AI agents",
      "role": "Senior AI Platform Engineer",
      "url": "https://jobs.ashbyhq.com/relevanceai/cfc7da1e-7e0a-488a-a39c-26536baeefba",
@@ -2948,8 +2141,18 @@
     "post_training_count": 0
    },
    "score": 35,
-   "evidence_key": "578e06ac3c73",
-   "brief": null
+   "evidence_key": "7ee3eea831a4",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their customers' delegated AI agents plan, act and complete multi-step team work like experts.",
+    "why_now": "An October 2026 Senior AI Platform Engineer post says agents and evals are core to every engineer's workflow, but nothing in the posts shows in-house model training yet.",
+    "champion_role": "Head of AI or CTO (inferred; no reporting line in the evidence)",
+    "first_question": "When your evals show agents failing on customer tasks, do you fix prompts and harness, or would you want to train the underlying model?",
+    "evidence_ids": [
+     "evals",
+     "agent_product"
+    ]
+   }
   },
   {
    "name": "Swayable",
@@ -3013,8 +2216,18 @@
     "post_training_count": 0
    },
    "score": 35,
-   "evidence_key": "01d6fb5b3486",
-   "brief": null
+   "evidence_key": "7cfc2fd47486",
+   "brief": {
+    "fit": "possible",
+    "what_they_would_train": "How their multi-step, tool-using agents reason through consumer opinion and content impact tasks inside the product experience.",
+    "why_now": "A November 2026 AI Product Manager post describes building and evaluating complex agents and evaluation harnesses now. No post mentions model training yet, so training would be a next step.",
+    "champion_role": "Head of Engineering or CTO (inferred; posts say the AI Product Manager partners with engineering, but no reporting line is given)",
+    "first_question": "When your agent evals show a failure pattern today, do you fix it with prompts and tooling, or would you want to train the model itself?",
+    "evidence_ids": [
+     "evals",
+     "agent_product"
+    ]
+   }
   },
   {
    "name": "Qventus",
@@ -3063,7 +2276,7 @@
     "post_training_count": 0
    },
    "score": 30,
-   "evidence_key": "fc06ef22dcc2",
+   "evidence_key": "ad06a236ac14",
    "brief": null
   },
   {
@@ -3089,7 +2302,7 @@
      "posted": "2026-10-12"
     },
     "feedback_loop": {
-     "quote": "Use customer feedback, product usage, and relevant metrics to see whether the experience works and what to improve next.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n3+ years in product design",
+     "quote": "Use customer feedback, product usage, and relevant metrics to see whether the experience works and what to improve next.\n",
      "match": "customer feedback",
      "role": "Senior Product Designer",
      "url": "https://jobs.ashbyhq.com/clueso/b0e86aa8-0d88-4f6d-b70b-3c718a9db78d",
@@ -3100,7 +2313,7 @@
    "open_roles": 3,
    "hf": null,
    "score": 25,
-   "evidence_key": "5b5d83dd32f8",
+   "evidence_key": "b228c633f858",
    "brief": null
   },
   {
@@ -3114,14 +2327,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "ABOUT CODERABBIT\n\nCodeRabbit is the governance and control layer for agentic software development, helping engineering teams trust the code they ship",
+     "quote": "CodeRabbit is the governance and control layer for agentic software development, helping engineering teams trust the code they ship",
      "match": "agentic",
      "role": "IT Operations Engineer",
      "url": "https://jobs.ashbyhq.com/coderabbit/75ce917d-dc5a-40ff-8f64-9108bf1b73ed",
      "posted": "2026-12-03"
     },
     "feedback_loop": {
-     "quote": "Build relationships with the developers and engineering leaders who use CodeRabbit, run feedback loops with our largest customers, and turn what you hear into what we build.\n\n",
+     "quote": "Build relationships with the developers and engineering leaders who use CodeRabbit, run feedback loops with our largest customers, and turn what you hear into what we build.\n",
      "match": "feedback loops",
      "role": "Product Manager - All Levels",
      "url": "https://jobs.ashbyhq.com/coderabbit/427dffaf-9661-47c7-8155-171d9ba6069c",
@@ -3138,7 +2351,7 @@
    "open_roles": 45,
    "hf": null,
    "score": 25,
-   "evidence_key": "8e9abb3a6fd6",
+   "evidence_key": "369b4fb4794a",
    "brief": null
   },
   {
@@ -3152,14 +2365,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Senior Software Engineer, Voice Agents",
+     "quote": "enior Software Engineer, Voice Agents",
      "match": "Voice Agents",
      "role": "Senior Software Engineer, Voice Agents",
      "url": "https://jobs.ashbyhq.com/Commure/ab427dd6-e14e-47a8-8f2d-d445b4bc1ec2",
      "posted": "2026-10-22"
     },
     "feedback_loop": {
-     "quote": "Collaborate with Operations and Customer Success to improve how customer feedback is handled and turn it into key product improvements\n\n",
+     "quote": "Collaborate with Operations and Customer Success to improve how customer feedback is handled and turn it into key product improvements\n",
      "match": "customer feedback",
      "role": "Senior Engineering Manager, Ambient Product",
      "url": "https://jobs.ashbyhq.com/Commure/40ffe9d2-8a7d-4504-9239-38ddd69a2e82",
@@ -3253,7 +2466,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "ed45f28678c8",
+   "evidence_key": "22f07fcec999",
    "brief": null
   },
   {
@@ -3272,7 +2485,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "You join customer calls (about once a week), form a clear point of view on what to build, translate feedback into scoped product decisions, and follow through.\n\nUse AI throughout\n\nYou reach for agentic solutions first",
+     "quote": "You reach for agentic solutions first",
      "match": "agentic",
      "role": "Senior Product Engineer (\u00a380k-125k + Equity) ",
      "url": "https://jobs.ashbyhq.com/conveo/77012532-dbb4-4f22-be5c-59aa403b8fc8",
@@ -3301,7 +2514,7 @@
    "open_roles": 22,
    "hf": null,
    "score": 25,
-   "evidence_key": "fad7a3a6a7e6",
+   "evidence_key": "e15f16008835",
    "brief": null
   },
   {
@@ -3315,14 +2528,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "\n\nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n\n\n\n",
+     "quote": "By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n",
      "match": "AI agents",
      "role": "Senior Solutions Engineer (Product Expert) | Housing",
      "url": "https://jobs.ashbyhq.com/EliseAI/4aecb9e2-907b-47af-8e61-4bc37a3af4e7",
      "posted": "2026-12-02"
     },
     "feedback_loop": {
-     "quote": "Collaborate with the other teams in Product Solutions to relay user feedback, identify recurring issues, run audits and contribute to product improvements\n\n",
+     "quote": "Collaborate with the other teams in Product Solutions to relay user feedback, identify recurring issues, run audits and contribute to product improvements\n",
      "match": "user feedback",
      "role": "Product Solutions Analyst | Housing",
      "url": "https://jobs.ashbyhq.com/EliseAI/8a341934-e5ee-4ae8-924c-a4f246087c6a",
@@ -3346,7 +2559,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "02d2ef96be4f",
+   "evidence_key": "5585196ec988",
    "brief": null
   },
   {
@@ -3360,14 +2573,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Product Manager, Agentic Search",
+     "quote": "roduct Manager, Agentic Search",
      "match": "Agentic",
      "role": "Product Manager, Agentic Search",
      "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
      "posted": "2026-11-20"
     },
     "feedback_loop": {
-     "quote": "Run the global operating model locally: SA to FDE handoffs, account health reviews, escalation paths, and the product feedback loop\n\n",
+     "quote": "Run the global operating model locally: SA to FDE handoffs, account health reviews, escalation paths, and the product feedback loop\n",
      "match": "feedback loop",
      "role": "Head of Field Engineering, APJ",
      "url": "https://jobs.ashbyhq.com/exa/d7a0a11f-ed8a-4110-a375-2886e7add15f",
@@ -3399,7 +2612,7 @@
    "open_roles": 55,
    "hf": null,
    "score": 25,
-   "evidence_key": "bcfad6066a0f",
+   "evidence_key": "fd431c46c2fe",
    "brief": null
   },
   {
@@ -3413,14 +2626,14 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "Use analytics, user feedback, and experimentation to improve navigation, engagement, and conversion.\n\n\n\n\nQUALIFICATIONS\n\n",
+     "quote": "Use analytics, user feedback, and experimentation to improve navigation, engagement, and conversion.\n",
      "match": "user feedback",
      "role": "Web Designer",
      "url": "https://jobs.ashbyhq.com/factory/76230d58-efc3-45fa-8af9-70901be03d7c",
      "posted": "2026-09-21"
     },
     "agent_product": {
-     "quote": "Hands-on experience with agentic coding tools, LLM-based products, or developer platform sales\n\n",
+     "quote": "Hands-on experience with agentic coding tools, LLM-based products, or developer platform sales\n",
      "match": "agentic",
      "role": "Regional Director, Solutions Engineering, Enterprise - Central ",
      "url": "https://jobs.ashbyhq.com/factory/91340501-bd5f-423e-afcf-c206f1ac8088",
@@ -3431,7 +2644,7 @@
    "open_roles": 51,
    "hf": null,
    "score": 25,
-   "evidence_key": "0bebb551b9b2",
+   "evidence_key": "b2b6819cd299",
    "brief": null
   },
   {
@@ -3445,14 +2658,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "...A Function that\u2019s built from an agent-first lens.\n\nWe're building our quality and automation capacity around agentic tooling, and this role sits at the center of that: using agents to take on the repetitive work of finding, reprod...",
+     "quote": "We're building our quality and automation capacity around agentic tooling, and this role sits at the center of that: using agents to take on the repetitive work of finding, reproducing, and resolving issues, strengthening our inte...",
      "match": "agentic",
      "role": "Software Engineer, Quality & Automation",
      "url": "https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651",
      "posted": "2026-12-03"
     },
     "feedback_loop": {
-     "quote": "Help improve debugging workflows and internal playbooks\n\nContribute to Customer Feedback Execution\n\n",
+     "quote": "Contribute to Customer Feedback Execution\n",
      "match": "Customer Feedback",
      "role": "Senior Software Engineer, Production Support",
      "url": "https://jobs.ashbyhq.com/fieldguide/eb8b637c-d9cd-4b98-99e4-ea5113701473",
@@ -3476,7 +2689,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "7afee3f15a4c",
+   "evidence_key": "f6e36184991c",
    "brief": null
   },
   {
@@ -3495,14 +2708,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "...we've grown from 0 to 200+ customers, raised $52M from investors including a16z, 8VC and Y Combinator.\n\nOur AI agents retrieve deduction data, validate charges, automate cash application, and dispute invalid claims \u2014 work that wo...",
+     "quote": "Our AI agents retrieve deduction data, validate charges, automate cash application, and dispute invalid claims \u2014 work that would take a full-time employee years to complete",
      "match": "AI agents",
      "role": "GTM Engineer",
      "url": "https://jobs.ashbyhq.com/glimpse/8801746a-61e2-4aff-8796-4335bc9a83f1",
      "posted": "2026-12-02"
     },
     "feedback_loop": {
-     "quote": "In-person team in NYC \u2013 high ownership, fast feedback loops\n\n",
+     "quote": "In-person team in NYC \u2013 high ownership, fast feedback loops\n",
      "match": "feedback loops",
      "role": "GTM Engineer",
      "url": "https://jobs.ashbyhq.com/glimpse/8801746a-61e2-4aff-8796-4335bc9a83f1",
@@ -3513,7 +2726,7 @@
    "open_roles": 4,
    "hf": null,
    "score": 25,
-   "evidence_key": "84a7f31478a6",
+   "evidence_key": "421134e21477",
    "brief": null
   },
   {
@@ -3534,7 +2747,7 @@
      "posted": "2026-12-03"
     },
     "feedback_loop": {
-     "quote": "Turn successful pilots into lasting customer relationships: Use performance data and customer feedback to improve agent effectiveness, demonstrate value, and drive conversion from pilot programs to ongoing commercial partnerships.\n\n",
+     "quote": "Turn successful pilots into lasting customer relationships: Use performance data and customer feedback to improve agent effectiveness, demonstrate value, and drive conversion from pilot programs to ongoing commercial partnerships.\n",
      "match": "customer feedback",
      "role": "Forward Deployed Product Manager",
      "url": "https://jobs.ashbyhq.com/infinitus/f6cb1421-81c9-4403-b0d8-b73e1dffdbae",
@@ -3545,7 +2758,7 @@
    "open_roles": 8,
    "hf": null,
    "score": 25,
-   "evidence_key": "8b00d623bf95",
+   "evidence_key": "4da3d133332b",
    "brief": null
   },
   {
@@ -3588,7 +2801,55 @@
    "open_roles": 17,
    "hf": null,
    "score": 25,
-   "evidence_key": "862fc87a7811",
+   "evidence_key": "fcc45c47c05e",
+   "brief": null
+  },
+  {
+   "name": "Lovable",
+   "website": "lovable.dev",
+   "note": "app builder",
+   "source": "seed list",
+   "board": {
+    "ats": "ashby",
+    "slug": "lovable"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "Worked on agentic AI systems or built with LLMs before\n",
+     "match": "agentic",
+     "role": "Staff Software Engineer, Enterprise",
+     "url": "https://jobs.ashbyhq.com/lovable/a3984ab8-067f-45c4-a644-a2f60c9ed697",
+     "posted": "2026-11-17"
+    },
+    "feedback_loop": {
+     "quote": "Run a tight feedback loop with chargebacks, support, and trust & safety to label, learn, and re-deploy weekly.\n",
+     "match": "feedback loop",
+     "role": "Trust & Safety Engineer",
+     "url": "https://jobs.ashbyhq.com/lovable/13c2f37b-a60c-4601-993b-88baac9cbdfc",
+     "posted": "2026-10-31"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Brand Designer, AI & Ops",
+     "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75",
+     "posted": "2026-08-06"
+    },
+    {
+     "title": "Member of Technical Staff, Applied AI (Marketing)",
+     "url": "https://jobs.ashbyhq.com/lovable/5757fd07-a192-4986-8cdc-1cded652d49d",
+     "posted": "2026-10-05"
+    },
+    {
+     "title": "AI-Led Scaled Customer Success Manager",
+     "url": "https://jobs.ashbyhq.com/lovable/3944f55e-910f-4248-ba28-2c1e6143eb28",
+     "posted": "2026-10-28"
+    }
+   ],
+   "open_roles": 56,
+   "hf": null,
+   "score": 25,
+   "evidence_key": "0a1d544f1625",
    "brief": null
   },
   {
@@ -3614,7 +2875,7 @@
      "posted": "2026-09-04"
     },
     "feedback_loop": {
-     "quote": "Iterate on feature extraction pipelines according to customer feedback and metrics changes.\n\n\nREQUIREMENTS\n\n",
+     "quote": "Iterate on feature extraction pipelines according to customer feedback and metrics changes.\n",
      "match": "customer feedback",
      "role": "Perception Engineer",
      "url": "https://jobs.ashbyhq.com/mach9/622a014b-ff77-45bd-9caa-61a6506884ed",
@@ -3625,7 +2886,7 @@
    "open_roles": 15,
    "hf": null,
    "score": 25,
-   "evidence_key": "d84b17d57a93",
+   "evidence_key": "b34382141b8b",
    "brief": null
   },
   {
@@ -3639,14 +2900,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Health systems' own teams build and ship AI agents on Notable \u2014 we're turning schedulers, analysts, and operations leads into people who deploy AI systems for a living, a career path nobody else in healthcare is offering them.\n\n",
+     "quote": "Health systems' own teams build and ship AI agents on Notable \u2014 we're turning schedulers, analysts, and operations leads into people who deploy AI systems for a living, a career path nobody else in healthcare is offering them.\n",
      "match": "AI agents",
      "role": "Senior AI Product Manager",
      "url": "https://jobs.ashbyhq.com/notable/3a7e2f4e-6570-4101-92a3-9731eadc23ad",
      "posted": "2026-09-03"
     },
     "feedback_loop": {
-     "quote": "Implement and manage engineering metrics such as team velocity, code quality, and successful deployments to continually improve team performance and effectiveness.\n\n",
+     "quote": "Implement and manage engineering metrics such as team velocity, code quality, and successful deployments to continually improve team performance and effectiveness.\n",
      "match": "continually improve",
      "role": "Engineering Manager",
      "url": "https://jobs.ashbyhq.com/notable/97276828-f2a7-44d0-9ee3-5976b366fd6f",
@@ -3670,7 +2931,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "fc0482e0d286",
+   "evidence_key": "6f374eeb64c9",
    "brief": null
   },
   {
@@ -3689,14 +2950,14 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "Execute feature changes based on user feedback, recommend and execute improvements\n\n\n\n\nWHO YOU ARE\n\n",
+     "quote": "Execute feature changes based on user feedback, recommend and execute improvements\n",
      "match": "user feedback",
      "role": "Senior Full Stack Engineer ",
      "url": "https://jobs.ashbyhq.com/overview/5d777141-fc61-403c-a39d-0b11ab93b7de",
      "posted": "2026-11-05"
     },
     "agent_product": {
-     "quote": "Professional experience with (or a strong passion for) using AI agent tools to architect solutions and solve difficult problems efficiently.\n\n\nNICE TO HAVE\n\n",
+     "quote": "Professional experience with (or a strong passion for) using AI agent tools to architect solutions and solve difficult problems efficiently.\n",
      "match": "AI agent",
      "role": "Senior Full Stack Engineer, GenAI & Web Tools",
      "url": "https://jobs.ashbyhq.com/overview/07661759-6665-49dc-af13-35b7af01afa8",
@@ -3707,7 +2968,7 @@
    "open_roles": 45,
    "hf": null,
    "score": 25,
-   "evidence_key": "4ee9c5ae8233",
+   "evidence_key": "cb9a9c2bcb00",
    "brief": null
   },
   {
@@ -3728,7 +2989,7 @@
      "posted": "2026-11-30"
     },
     "feedback_loop": {
-     "quote": "Product & Feedback Loop: Represent partner and customer insights to Product and Engineering, contributing to roadmap discussions and continuous improvement.\n\n\nWHO YOU ARE:\n\n",
+     "quote": "Product & Feedback Loop: Represent partner and customer insights to Product and Engineering, contributing to roadmap discussions and continuous improvement.\n",
      "match": "Feedback Loop",
      "role": "Lead Partner Solutions Engineer",
      "url": "https://jobs.ashbyhq.com/parloa/dd277926-f656-4e04-8470-e14d210d7db3",
@@ -3752,7 +3013,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "a9e01ab3b5f7",
+   "evidence_key": "8b98f257718f",
    "brief": null
   },
   {
@@ -3771,14 +3032,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "That collaboration shows up in everything we ship: AI agents that extract and structure plan data, tools that turn complexity into clarity for employees, and workflows that save carriers and consultants hundreds of hours per case....",
+     "quote": "That collaboration shows up in everything we ship: AI agents that extract and structure plan data, tools that turn complexity into clarity for employees, and workflows that save carriers and consultants hundreds of hours per case.\n",
      "match": "AI agents",
      "role": "Fullstack engineer",
      "url": "https://jobs.ashbyhq.com/pasito/f25d070d-747f-4be9-8f6b-2141619b46f2",
      "posted": "2026-12-01"
     },
     "feedback_loop": {
-     "quote": "...ou understand that great products are not invented in one pass, but discovered through relentless iteration, customer feedback, and thoughtful execution.\n\n\n\nWHAT YOU'LL DO\n\n\n\nBUILD FULL-STACK PRODUCT EXPERIENCES\n\nDesign, build, an...",
+     "quote": "You understand that great products are not invented in one pass, but discovered through relentless iteration, customer feedback, and thoughtful execution.\n",
      "match": "customer feedback",
      "role": "Fullstack engineer",
      "url": "https://jobs.ashbyhq.com/pasito/f25d070d-747f-4be9-8f6b-2141619b46f2",
@@ -3789,7 +3050,7 @@
    "open_roles": 6,
    "hf": null,
    "score": 25,
-   "evidence_key": "36f9fe39577b",
+   "evidence_key": "11c8144debaf",
    "brief": null
   },
   {
@@ -3815,7 +3076,7 @@
      "posted": "2026-12-02"
     },
     "feedback_loop": {
-     "quote": "Define PermitFlow\u2019s Product operating system, including planning processes, PRD standards, launch processes, product metrics, customer feedback systems, and cross-functional collaboration models.\n\n",
+     "quote": "Define PermitFlow\u2019s Product operating system, including planning processes, PRD standards, launch processes, product metrics, customer feedback systems, and cross-functional collaboration models.\n",
      "match": "customer feedback",
      "role": "Head of Product Operations",
      "url": "https://jobs.ashbyhq.com/permitflow/0b719be6-bd78-4690-96ce-8bf84afde0dd",
@@ -3832,7 +3093,7 @@
    "open_roles": 18,
    "hf": null,
    "score": 25,
-   "evidence_key": "28c36f49be18",
+   "evidence_key": "f59d269957dd",
    "brief": null
   },
   {
@@ -3851,14 +3112,14 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "Partner with the Integrations Program Manager to share real-time customer feedback and edge-case patterns\n\n",
+     "quote": "Partner with the Integrations Program Manager to share real-time customer feedback and edge-case patterns\n",
      "match": "customer feedback",
      "role": "Customer Solutions Engineer",
      "url": "https://jobs.ashbyhq.com/popl/5dda8b68-dcba-41fe-aad8-522619e0cfc5",
      "posted": "2026-10-29"
     },
     "agent_product": {
-     "quote": "...products.\n\nWe are looking for a senior-level IC who is excellent in Figma and comfortable designing complex, multi-step workflows in simple and intuitive ways...",
+     "quote": "We are looking for a senior-level IC who is excellent in Figma and comfortable designing complex, multi-step workflows in simple and intuitive ways",
      "match": "multi-step workflows",
      "role": "Senior Product Designer",
      "url": "https://jobs.ashbyhq.com/popl/c1a5f4d7-1fe9-41a1-baf5-602b6ebb576d",
@@ -3869,7 +3130,7 @@
    "open_roles": 6,
    "hf": null,
    "score": 25,
-   "evidence_key": "4405e153557d",
+   "evidence_key": "719458fedbcf",
    "brief": null
   },
   {
@@ -3883,14 +3144,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "AI Agent Security Architect",
+     "quote": "I Agent Security Architect",
      "match": "AI Agent",
      "role": "AI Agent Security Architect",
      "url": "https://jobs.ashbyhq.com/replit/df7b6d30-9da1-4ace-8121-17c2aa55aa6f",
      "posted": "2026-09-01"
     },
     "feedback_loop": {
-     "quote": "Ship quickly and iterate based on customer feedback and usage data\n\n",
+     "quote": "Ship quickly and iterate based on customer feedback and usage data\n",
      "match": "customer feedback",
      "role": "Forward Deployed Engineer (UK)",
      "url": "https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9",
@@ -3914,7 +3175,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "6c6d4ab6f603",
+   "evidence_key": "d89c2a34ad1e",
    "brief": null
   },
   {
@@ -3933,14 +3194,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context, and human oversight to safely automate and optimize their decisions\u2014approving more customers, reimbursing claims instantly, stoppi...",
+     "quote": "With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context, and human oversight to safely automate and optimize their decisions\u2014approving more customers, reimbursing claims instantly, stopping...",
      "match": "Agentic",
      "role": "Engineering Team Lead",
      "url": "https://jobs.ashbyhq.com/taktile/98377ca0-bc27-4b66-89bb-bee91b9d8356",
      "posted": "2026-12-01"
     },
     "feedback_loop": {
-     "quote": "Track adoption and performance of platform capabilities through metrics and customer feedback, identifying opportunities for iteration\n\n\n\n\nWHO YOU ARE\n\n",
+     "quote": "Track adoption and performance of platform capabilities through metrics and customer feedback, identifying opportunities for iteration\n",
      "match": "customer feedback",
      "role": "Senior Product Manager - Platform",
      "url": "https://jobs.ashbyhq.com/taktile/071b2936-1222-47e5-b050-400209ebd406",
@@ -3951,7 +3212,7 @@
    "open_roles": 23,
    "hf": null,
    "score": 25,
-   "evidence_key": "86a12e2d04ff",
+   "evidence_key": "ecb21c10f867",
    "brief": null
   },
   {
@@ -3983,7 +3244,7 @@
    "open_roles": 16,
    "hf": null,
    "score": 25,
-   "evidence_key": "083d93c5dba0",
+   "evidence_key": "978b29c0ddbc",
    "brief": null
   },
   {
@@ -3997,14 +3258,14 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Trusted by 1 million developers building the future of voice agents\n\n",
+     "quote": "Trusted by 1 million developers building the future of voice agents\n",
      "match": "voice agents",
      "role": "Solutions Engineer",
      "url": "https://jobs.ashbyhq.com/vapi/03532365-7180-4999-b534-24595884aeb9",
      "posted": "2026-10-27"
     },
     "feedback_loop": {
-     "quote": "Bring customer feedback to Product and Engineering to influence the roadmap.\n\n\u00a0\n\n\nWHO YOU ARE:\n\n",
+     "quote": "Bring customer feedback to Product and Engineering to influence the roadmap.\n",
      "match": "customer feedback",
      "role": "Solutions Engineer",
      "url": "https://jobs.ashbyhq.com/vapi/03532365-7180-4999-b534-24595884aeb9",
@@ -4015,7 +3276,7 @@
    "open_roles": 5,
    "hf": null,
    "score": 25,
-   "evidence_key": "eccfe0b9e571",
+   "evidence_key": "303f712765f9",
    "brief": null
   },
   {
@@ -4060,7 +3321,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "8703f8470e91",
+   "evidence_key": "23fa67e2c242",
    "brief": null
   },
   {
@@ -4111,7 +3372,38 @@
    "open_roles": 38,
    "hf": null,
    "score": 15,
-   "evidence_key": "4c8d44fd96b6",
+   "evidence_key": "1f1ab00eac87",
+   "brief": null
+  },
+  {
+   "name": "Artisan",
+   "website": "artisan.co",
+   "note": "sales agents",
+   "source": "seed list",
+   "board": {
+    "ats": "ashby",
+    "slug": "artisan"
+   },
+   "signals": {
+    "agent_product": {
+     "quote": "At Artisan, we're working on a new, ambitious project that will push the boundaries of what agentic AI can do",
+     "match": "agentic",
+     "role": "Staff AI Engineer - Agent Architecture & Behavior",
+     "url": "https://jobs.ashbyhq.com/artisan/4e533b35-d89d-4801-89d2-a77f8b4d5290",
+     "posted": "2026-09-13"
+    }
+   },
+   "ml_roles": [
+    {
+     "title": "Staff AI Engineer - Agent Architecture & Behavior",
+     "url": "https://jobs.ashbyhq.com/artisan/4e533b35-d89d-4801-89d2-a77f8b4d5290",
+     "posted": "2026-09-13"
+    }
+   ],
+   "open_roles": 4,
+   "hf": null,
+   "score": 15,
+   "evidence_key": "1ccd19256101",
    "brief": null
   },
   {
@@ -4130,7 +3422,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "...ers most and communities get the response they need.\n\n\n\nAVA https://www.aurelian.com/ava is a conversational AI agent that answers non-emergency calls; the agent routes, triages, and resolves the calls without any human interventi...",
+     "quote": "AVA https://www.aurelian.com/ava is a conversational AI agent that answers non-emergency calls; the agent routes, triages, and resolves the calls without any human intervention",
      "match": "AI agent",
      "role": "Forward Deployed Engineer",
      "url": "https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20",
@@ -4141,7 +3433,7 @@
    "open_roles": 5,
    "hf": null,
    "score": 15,
-   "evidence_key": "6d134d55bddc",
+   "evidence_key": "ab5d1f0e6046",
    "brief": null
   },
   {
@@ -4160,7 +3452,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Build agentic workflows that coordinate AI tools and data services to perform research, enrichment, and verification, while keeping humans in the loop for review.\n\n",
+     "quote": "Build agentic workflows that coordinate AI tools and data services to perform research, enrichment, and verification, while keeping humans in the loop for review.\n",
      "match": "agentic",
      "role": "Software Engineer, Product",
      "url": "https://jobs.ashbyhq.com/brettonai/191496c7-6aa7-4d11-897d-7681aec0e6b9",
@@ -4171,7 +3463,7 @@
    "open_roles": 1,
    "hf": null,
    "score": 15,
-   "evidence_key": "04cf5f155a71",
+   "evidence_key": "0ff29030f776",
    "brief": null
   },
   {
@@ -4190,7 +3482,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Optimize agentic correctness, cost, and velocity\n\n",
+     "quote": "Optimize agentic correctness, cost, and velocity\n",
      "match": "agentic",
      "role": "Agent Researcher",
      "url": "https://jobs.ashbyhq.com/bunkerhillhealth/bfaa5763-233c-46a8-87bf-0df3cb462f58",
@@ -4207,7 +3499,7 @@
    "open_roles": 5,
    "hf": null,
    "score": 15,
-   "evidence_key": "4d466c7cfd6a",
+   "evidence_key": "f83852638b91",
    "brief": null
   },
   {
@@ -4221,7 +3513,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "At Campfire, we're building AI agents to automate the heavy lifting and cut implementations from months to weeks.\n\n\n\nAs a Data Engineer, you'll be an architect of the agentic platform at the heart of that effort: the system that m...",
+     "quote": "At Campfire, we're building AI agents to automate the heavy lifting and cut implementations from months to weeks.\n",
      "match": "AI agents",
      "role": "Data Engineer",
      "url": "https://jobs.ashbyhq.com/campfire/2b30b7a1-3649-40e5-804a-ea07bfc94318",
@@ -4245,7 +3537,7 @@
     "post_training_count": 0
    },
    "score": 15,
-   "evidence_key": "3643ab518be0",
+   "evidence_key": "798fc4be2ef1",
    "brief": null
   },
   {
@@ -4264,7 +3556,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Cinder gives platforms one command center to fight back: to write and enforce policy, deploy AI agents against abuse in real time, investigate threats, file NCMEC reports, and prove their safety programs are working.\n\nOur customer...",
+     "quote": "Cinder gives platforms one command center to fight back: to write and enforce policy, deploy AI agents against abuse in real time, investigate threats, file NCMEC reports, and prove their safety programs are working.\n",
      "match": "AI agents",
      "role": "Forward Deployed Engineer",
      "url": "https://jobs.ashbyhq.com/cinder/6f396cdb-f89b-4f41-a0c2-8b316a3509ef",
@@ -4275,7 +3567,7 @@
    "open_roles": 3,
    "hf": null,
    "score": 15,
-   "evidence_key": "641a0eb9a349",
+   "evidence_key": "c1548784f6b7",
    "brief": null
   },
   {
@@ -4300,7 +3592,7 @@
    "open_roles": 11,
    "hf": null,
    "score": 15,
-   "evidence_key": "e7b9b4818606",
+   "evidence_key": "556f321c1702",
    "brief": null
   },
   {
@@ -4351,7 +3643,7 @@
    "open_roles": 19,
    "hf": null,
    "score": 15,
-   "evidence_key": "154bfeb0043e",
+   "evidence_key": "99f3da3e07e4",
    "brief": null
   },
   {
@@ -4370,7 +3662,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Build and maintain demos, sample applications, and integrations that show Formal working with real databases, cloud infrastructure, and AI agents.\n\n",
+     "quote": "Build and maintain demos, sample applications, and integrations that show Formal working with real databases, cloud infrastructure, and AI agents.\n",
      "match": "AI agents",
      "role": "Software Engineer | Developer Relations",
      "url": "https://jobs.ashbyhq.com/formal/1249d7c4-0284-43a8-b78a-4f2bc7ce561b",
@@ -4381,7 +3673,7 @@
    "open_roles": 4,
    "hf": null,
    "score": 15,
-   "evidence_key": "f78d914ba15f",
+   "evidence_key": "72822fad059f",
    "brief": null
   },
   {
@@ -4411,7 +3703,7 @@
    "open_roles": 28,
    "hf": null,
    "score": 15,
-   "evidence_key": "6cfd05941ddb",
+   "evidence_key": "e997f085e1d6",
    "brief": null
   },
   {
@@ -4430,7 +3722,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Improve how we build: our model harness, our coding agents, our infra, etc.\n\n\nWHO YOU ARE:\n\nEveryone we hire:\n\n",
+     "quote": "Improve how we build: our model harness, our coding agents, our infra, etc.\n",
      "match": "coding agents",
      "role": "Software Engineer ",
      "url": "https://jobs.ashbyhq.com/govdash/911b41b3-c74a-44db-88ea-96cafb957466",
@@ -4441,7 +3733,7 @@
    "open_roles": 2,
    "hf": null,
    "score": 15,
-   "evidence_key": "b33fe2da5f1a",
+   "evidence_key": "35b8954183f3",
    "brief": null
   },
   {
@@ -4466,7 +3758,7 @@
    "open_roles": 10,
    "hf": null,
    "score": 15,
-   "evidence_key": "db6d6f69953f",
+   "evidence_key": "e4aa3a78d2c6",
    "brief": null
   },
   {
@@ -4485,7 +3777,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Senior Forward Deployed Agentic Engineer",
+     "quote": "enior Forward Deployed Agentic Engineer",
      "match": "Agentic",
      "role": "Senior Forward Deployed Agentic Engineer",
      "url": "https://jobs.ashbyhq.com/Gumloop/f5b326dc-99b0-4a4f-bad4-b3ba54b32d2e",
@@ -4496,7 +3788,7 @@
    "open_roles": 10,
    "hf": null,
    "score": 15,
-   "evidence_key": "cac142809159",
+   "evidence_key": "36c5f4485e93",
    "brief": null
   },
   {
@@ -4526,7 +3818,7 @@
    "open_roles": 6,
    "hf": null,
    "score": 15,
-   "evidence_key": "fa4cef1f5253",
+   "evidence_key": "d6028831c9d8",
    "brief": null
   },
   {
@@ -4545,7 +3837,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Evaluating agentic or LLM-reasoning systems.\n\n",
+     "quote": "Evaluating agentic or LLM-reasoning systems.\n",
      "match": "agentic",
      "role": "Data Scientist",
      "url": "https://jobs.ashbyhq.com/InscribeAI/364493e1-bae5-4ae6-975e-5666054464ce",
@@ -4556,7 +3848,7 @@
    "open_roles": 5,
    "hf": null,
    "score": 15,
-   "evidence_key": "e35747b47cfd",
+   "evidence_key": "23443ab83a32",
    "brief": null
   },
   {
@@ -4575,7 +3867,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Architecting, building, and deploying bespoke AI agents using Kernel\u2019s tooling\n\n",
+     "quote": "Architecting, building, and deploying bespoke AI agents using Kernel\u2019s tooling\n",
      "match": "AI agents",
      "role": "Senior Solutions Engineer",
      "url": "https://jobs.ashbyhq.com/kernel/5174916f-1fc3-4717-a427-e7263301485f",
@@ -4586,7 +3878,7 @@
    "open_roles": 12,
    "hf": null,
    "score": 15,
-   "evidence_key": "709263c8f945",
+   "evidence_key": "bd49800ac97e",
    "brief": null
   },
   {
@@ -4605,7 +3897,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "You have hands-on experience with LLM APIs, agents, tool use, retrieval and workflow automation, and you know how to choose between models and approaches.\n\n",
+     "quote": "You have hands-on experience with LLM APIs, agents, tool use, retrieval and workflow automation, and you know how to choose between models and approaches.\n",
      "match": "tool use",
      "role": "Forward Deployed Engineer - m/f/d",
      "url": "https://jobs.ashbyhq.com/langdock/e27922a1-5484-410e-ada9-1d4f744b4ad6",
@@ -4616,7 +3908,7 @@
    "open_roles": 5,
    "hf": null,
    "score": 15,
-   "evidence_key": "a298c999fa3a",
+   "evidence_key": "95128cbd56d5",
    "brief": null
   },
   {
@@ -4652,7 +3944,7 @@
    "open_roles": 1,
    "hf": null,
    "score": 15,
-   "evidence_key": "f0beb6ecfef2",
+   "evidence_key": "85d4d2e5a362",
    "brief": null
   },
   {
@@ -4671,7 +3963,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "That covers threat modeling agentic systems, red teaming AI applications, building AI defenses, and assessing AI risk across internal tools and vendors.\u00a0\n\nThe expected working hours for this role are based in Pacific Time.\n\nHow yo...",
+     "quote": "That covers threat modeling agentic systems, red teaming AI applications, building AI defenses, and assessing AI risk across internal tools and vendors.\u00a0\n",
      "match": "agentic",
      "role": "Sr. Application Security Engineer",
      "url": "https://jobs.ashbyhq.com/prosper/7ea6fe9a-1df2-4aaf-aa4e-c603aa2479ef",
@@ -4682,7 +3974,7 @@
    "open_roles": 9,
    "hf": null,
    "score": 15,
-   "evidence_key": "686539504f28",
+   "evidence_key": "384a3b938b01",
    "brief": null
   },
   {
@@ -4707,7 +3999,7 @@
    "open_roles": 8,
    "hf": null,
    "score": 15,
-   "evidence_key": "4c3ca1b336fa",
+   "evidence_key": "bfa10a25bec8",
    "brief": null
   },
   {
@@ -4721,7 +4013,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "Our job is to help them run the numbers with impossible speed, accuracy, and insight.\n\nRillet is the Agentic ERP built for modern finance teams",
+     "quote": "Rillet is the Agentic ERP built for modern finance teams",
      "match": "Agentic",
      "role": "Finance Engineer",
      "url": "https://jobs.ashbyhq.com/rillet/ec617346-238e-43d1-9d1c-7f682bb517c0",
@@ -4732,7 +4024,7 @@
    "open_roles": 30,
    "hf": null,
    "score": 15,
-   "evidence_key": "18f93981ca30",
+   "evidence_key": "4dbf1d616659",
    "brief": null
   },
   {
@@ -4785,7 +4077,7 @@
     "post_training_count": 0
    },
    "score": 15,
-   "evidence_key": "cde51ccca2df",
+   "evidence_key": "c5e0fef94582",
    "brief": null
   },
   {
@@ -4804,7 +4096,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "...ing work.\n\nWe are the most outcome driven business model in the business because we\u2019ve proven our system and AI Agents actually work in driving the end result...",
+     "quote": "We are the most outcome driven business model in the business because we\u2019ve proven our system and AI Agents actually work in driving the end result",
      "match": "AI Agents",
      "role": "Staff Engineer",
      "url": "https://jobs.ashbyhq.com/wonderly/94aefc58-17d9-4898-888b-4615ae266bd7",
@@ -4821,7 +4113,7 @@
    "open_roles": 9,
    "hf": null,
    "score": 15,
-   "evidence_key": "beb70a06fd1c",
+   "evidence_key": "a944c9c76777",
    "brief": null
   },
   {
@@ -4840,7 +4132,7 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "Use customer feedback and delivery experience to shape product priorities and a technically credible path to follow-on work or renewal.\n\nProduct & GTM support\n\n",
+     "quote": "Use customer feedback and delivery experience to shape product priorities and a technically credible path to follow-on work or renewal.\n",
      "match": "customer feedback",
      "role": "Product Strategist | Aeromechanical Engineering",
      "url": "https://jobs.ashbyhq.com/gecko-robotics/0d35e313-05c0-449f-9d02-bf164b91ea65",
@@ -4864,7 +4156,7 @@
     "post_training_count": 0
    },
    "score": 10,
-   "evidence_key": "d53bfd1f7f88",
+   "evidence_key": "2bf8c2117ddb",
    "brief": null
   },
   {
@@ -4894,7 +4186,7 @@
    "open_roles": 30,
    "hf": null,
    "score": 10,
-   "evidence_key": "ce7ad0ae1749",
+   "evidence_key": "a6dfd7597170",
    "brief": null
   },
   {
@@ -4924,7 +4216,7 @@
    "open_roles": 4,
    "hf": null,
    "score": 10,
-   "evidence_key": "ebfa357395ce",
+   "evidence_key": "40134bd395b3",
    "brief": null
   },
   {
@@ -4943,7 +4235,7 @@
    },
    "signals": {
     "feedback_loop": {
-     "quote": "\n\nAs a fast-growing startup, we're revolutionizing retail with a data driven learning system that leverages customer feedback to create tailored products",
+     "quote": "As a fast-growing startup, we're revolutionizing retail with a data driven learning system that leverages customer feedback to create tailored products",
      "match": "customer feedback",
      "role": "Technical Design Assistant",
      "url": "https://jobs.ashbyhq.com/ShortStory/a77e5036-ec51-4f5e-a936-5faaa2cd75dc",
@@ -4954,7 +4246,7 @@
    "open_roles": 6,
    "hf": null,
    "score": 10,
-   "evidence_key": "db858f02e9f6",
+   "evidence_key": "ff05aaf9070b",
    "brief": null
   },
   {
@@ -4984,9 +4276,9 @@
    "open_roles": 9,
    "hf": null,
    "score": 10,
-   "evidence_key": "cd9e3e530842",
+   "evidence_key": "cceac3bac827",
    "brief": null
   }
  ],
- "runtime_s": 254
+ "runtime_s": 379
 }
