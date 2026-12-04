@@ -36,7 +36,7 @@
      "posted": "2026-11-30"
     },
     "post_training": {
-     "quote": "ember of Product Staff, Foundation Models & Post-Training",
+     "quote": "Member of Product Staff, Foundation Models & Post-Training",
      "match": "Post-Training",
      "role": "Member of Product Staff, Foundation Models & Post-Training",
      "url": "https://jobs.ashbyhq.com/Abridge/5b66aac3-cb7a-4bbc-a28c-9fb38cf16656",
@@ -101,7 +101,7 @@
     "post_training_count": 0
    },
    "score": 100,
-   "evidence_key": "755990b859a2",
+   "evidence_key": "7c9a6c8fefa5",
    "brief": {
     "fit": "strong",
     "what_they_would_train": "How their models draft clinical documentation, improved from evaluation results and user feedback across frontier, open-source and in-house models.",
@@ -1264,7 +1264,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "arketing Engineer (AI Agents)",
+     "quote": "Marketing Engineer (AI Agents)",
      "match": "AI Agents",
      "role": "Marketing Engineer (AI Agents)",
      "url": "https://job-boards.greenhouse.io/cresta/jobs/5476127008",
@@ -1422,7 +1422,7 @@
     "post_training_count": 0
    },
    "score": 45,
-   "evidence_key": "2713e0d9fd8e",
+   "evidence_key": "d584c4f286a1",
    "brief": {
     "fit": "possible",
     "what_they_would_train": "How their contact center AI agent handles customer conversations, including voice interactions, using traces from live deployments.",
@@ -1599,7 +1599,7 @@
      "posted": "2026-11-25"
     },
     "agent_product": {
-     "quote": "taff Software Engineer, AI Agents",
+     "quote": "Staff Software Engineer, AI Agents",
      "match": "AI Agents",
      "role": "Staff Software Engineer, AI Agents",
      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de",
@@ -1638,7 +1638,7 @@
    "open_roles": 136,
    "hf": null,
    "score": 45,
-   "evidence_key": "8d01549ee374",
+   "evidence_key": "c9d9e454cc53",
    "brief": {
     "fit": "possible",
     "what_they_would_train": "How Notion's workspace agents choose and carry out actions so outputs match what evals and customer feedback reward.",
@@ -1670,7 +1670,7 @@
      "posted": "2026-09-11"
     },
     "agent_product": {
-     "quote": "I Agent Experience Designer",
+     "quote": "AI Agent Experience Designer",
      "match": "AI Agent",
      "role": "AI Agent Experience Designer",
      "url": "https://www.observe.ai/position?gh_jid=5389451008",
@@ -1706,7 +1706,7 @@
     "post_training_count": 0
    },
    "score": 45,
-   "evidence_key": "1d73cb3403e5",
+   "evidence_key": "495945be438a",
    "brief": {
     "fit": "possible",
     "what_they_would_train": "How their contact center voice agents handle customer calls, learning from transcripts, analytics and customer feedback across deployments.",
@@ -2062,7 +2062,7 @@
      "posted": "2026-11-24"
     },
     "agent_product": {
-     "quote": "orward Deployed Engineer, Agentic AI",
+     "quote": "Forward Deployed Engineer, Agentic AI",
      "match": "Agentic",
      "role": "Forward Deployed Engineer, Agentic AI",
      "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5032627101",
@@ -2086,7 +2086,7 @@
     "post_training_count": 0
    },
    "score": 35,
-   "evidence_key": "4f8360c928e2",
+   "evidence_key": "4655cb377454",
    "brief": {
     "fit": "possible",
     "what_they_would_train": "How their voice agents use tools and complete customer conversations in production, judged against the evals their engineers already build.",
@@ -2365,7 +2365,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "enior Software Engineer, Voice Agents",
+     "quote": "Senior Software Engineer, Voice Agents",
      "match": "Voice Agents",
      "role": "Senior Software Engineer, Voice Agents",
      "url": "https://jobs.ashbyhq.com/Commure/ab427dd6-e14e-47a8-8f2d-d445b4bc1ec2",
@@ -2466,7 +2466,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "22f07fcec999",
+   "evidence_key": "2df02549136f",
    "brief": null
   },
   {
@@ -2573,7 +2573,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "roduct Manager, Agentic Search",
+     "quote": "Product Manager, Agentic Search",
      "match": "Agentic",
      "role": "Product Manager, Agentic Search",
      "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
@@ -2612,7 +2612,7 @@
    "open_roles": 55,
    "hf": null,
    "score": 25,
-   "evidence_key": "fd431c46c2fe",
+   "evidence_key": "56d4026f891c",
    "brief": null
   },
   {
@@ -3144,7 +3144,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "I Agent Security Architect",
+     "quote": "AI Agent Security Architect",
      "match": "AI Agent",
      "role": "AI Agent Security Architect",
      "url": "https://jobs.ashbyhq.com/replit/df7b6d30-9da1-4ace-8121-17c2aa55aa6f",
@@ -3175,7 +3175,7 @@
     "post_training_count": 0
    },
    "score": 25,
-   "evidence_key": "d89c2a34ad1e",
+   "evidence_key": "95161ab98b77",
    "brief": null
   },
   {
@@ -3777,7 +3777,7 @@
    },
    "signals": {
     "agent_product": {
-     "quote": "enior Forward Deployed Agentic Engineer",
+     "quote": "Senior Forward Deployed Agentic Engineer",
      "match": "Agentic",
      "role": "Senior Forward Deployed Agentic Engineer",
      "url": "https://jobs.ashbyhq.com/Gumloop/f5b326dc-99b0-4a4f-bad4-b3ba54b32d2e",
@@ -3788,7 +3788,7 @@
    "open_roles": 10,
    "hf": null,
    "score": 15,
-   "evidence_key": "36c5f4485e93",
+   "evidence_key": "894f9b94d0be",
    "brief": null
   },
   {
@@ -4280,5 +4280,5 @@
    "brief": null
   }
  ],
- "runtime_s": 379
+ "runtime_s": 91
 }
