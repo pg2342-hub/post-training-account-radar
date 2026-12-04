@@ -13,7 +13,7 @@ SIGNALS = {
     "post_training": {
         "label": "Hiring to post-train models",
         "weight": 40,
-        "pattern": r"post[- ]?train\w*|\bRLHF\b|\bRLAIF\b|\bGRPO\b|\bDPO\b|\bPPO\b|reinforcement learning|\bRL (?:environment|pipeline|training|infra\w*|from)|reward model\w*|fine[- ]?tun\w*|\bSFT\b|distill\w* (?:model|into)",
+        "pattern": r"post[- ]?train\w*|\bRLHF\b|\bRLAIF\b|\bGRPO\b|\bDPO\b|\bPPO\b|reinforcement learning|\bRL (?:environment|pipeline|training|infra\w*|from)|reward model\w*|fine[- ]?tun(?:e|es|ed|ing) (?:open[- ](?:source|weight) |small |custom |our (?:own )?|domain[- ]specific )?(?:LLMs?|language models?|foundation models?|models?|checkpoints?|weights)\b|\bSFT\b|distill\w* (?:model|into)",
     },
     # They already measure agent quality, so they hold the graders and tasks a training run needs.
     "evals": {
@@ -51,13 +51,23 @@ NOT_BUILD = re.compile(r"account (?:exec|manag)|sales|success|recruit|marketing|
 
 MAX_AGE_DAYS = 120
 
+# A training word inside a list of nice-to-have skills ("prompting, fine-tuning, or RAG";
+# "familiarity with reinforcement learning") says nothing about the team's own work.
+SKILL_LIST = re.compile(
+    r"familiar|exposure to|understanding of|knowledge of|experience (?:with|in)|background in|nice to have|bonus|a plus|"
+    r"useful (?:additional )?experience|such as|e\.g\.|\bor\b[^.]{0,40}$|skills?\b",
+    re.I,
+)
+# Roles that use the words without doing the training: interns, designers, and field roles that tune prompts.
+NOT_TRAINING_ROLE = re.compile(r"intern\b|design(?:er)?\b|forward deployed|solutions|deployment strateg|implementation", re.I)
+
 _SENT = re.compile(r"(?<=[.!?])\s+|\s+-\s+|\s*•\s*")
 
 
 def _sentence_with(text: str, start: int, end: int) -> str:
     """The sentence (or bullet) around a match, trimmed to 240 characters around it."""
-    left = max(text.rfind(". ", 0, start), text.rfind(" - ", 0, start), text.rfind("•", 0, start))
-    right_candidates = [i for i in (text.find(". ", end), text.find(" - ", end), text.find("•", end)) if i != -1]
+    left = max(text.rfind(". ", 0, start), text.rfind(" - ", 0, start), text.rfind("•", 0, start), text.rfind("\n\n", 0, start) + 1)
+    right_candidates = [i for i in (text.find(". ", end), text.find(" - ", end), text.find("•", end), text.find("\n\n", end)) if i != -1]
     right = min(right_candidates) if right_candidates else len(text)
     s = text[left + 1 if left >= 0 else 0: right + 1].strip(" .-•")
     if len(s) > 240:
@@ -97,7 +107,14 @@ def read_jobs(jobs: list[dict], today: str | None = None) -> dict:
                 continue
             if not is_build:
                 continue
-            m = re.search(spec["pattern"], text, re.I)
+            m = None
+            for cand in re.finditer(spec["pattern"], text, re.I):
+                in_title = cand.start() < len(j["title"])
+                if key == "post_training" and not in_title:
+                    if NOT_TRAINING_ROLE.search(j["title"]) or SKILL_LIST.search(_sentence_with(text, cand.start(), cand.end())):
+                        continue
+                m = cand
+                break
             if not m:
                 continue
             ev = {"quote": _sentence_with(text, m.start(), m.end()), "match": m.group(0),

@@ -26,9 +26,14 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
+      - name: Stop if the private exclusion list is missing
+        env:
+          EXCLUDE_PRIVATE: ${{ secrets.EXCLUDE_PRIVATE }}
+        run: test -n "$EXCLUDE_PRIVATE"
       - name: Collect, score and (on schedule or when asked) brief
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EXCLUDE_PRIVATE: ${{ secrets.EXCLUDE_PRIVATE }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.brief }}" = "true" ]; then
             python -m radar.run

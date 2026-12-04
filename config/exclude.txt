@@ -1,11 +1,6 @@
-# Already Trajectory customers (named on its own careers page or site)
-harvey
-rogo
-decagon
-clay
-nvidia
-trajectory
-# Continual-learning or post-training platforms (competitors, not customers)
+# Companies the radar leaves out, by reason. A private list of further names can be passed in the
+# EXCLUDE_PRIVATE environment variable (comma separated), for names that should not sit in a public repo.
+# Continual-learning and post-training platforms
 applied compute
 thinking machines
 prime intellect
@@ -13,7 +8,7 @@ openpipe
 predibase
 together ai
 fireworks ai
-# Frontier labs and model providers (partners, not customers)
+# Frontier labs and model providers
 openai
 anthropic
 google
@@ -26,11 +21,17 @@ ai21
 reka
 poolside
 magic
-# Already post-train their own models in-house
+# Already train their own models in-house (model builders, speech and image model companies)
 cognition
 windsurf
 cursor
 anysphere
+writer
+deepgram
+assemblyai
+perplexity
+photoroom
+sierra
 # Data labeling and model-training services
 scale ai
 labelbox
@@ -44,7 +45,7 @@ hud
 afterquery
 mundo ai
 sieve
-# Developer infrastructure, not an agent product with its own users
+# Developer infrastructure (databases, gateways, frameworks), not an agent product with its own users
 lancedb
 litellm
 mastra

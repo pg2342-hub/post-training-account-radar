@@ -29,16 +29,13 @@ def excluded() -> set[str]:
     return {norm(l) for l in lines if l.strip() and not l.startswith("#")}
 
 
-def excluded_hashed() -> set[str]:
-    import hashlib
-    lines = Path("config/exclude_hashed.txt").read_text().splitlines()
-    return {l.strip() for l in lines if l.strip() and not l.startswith("#")}
+def excluded_private() -> set[str]:
+    import os
+    return {norm(x) for x in os.environ.get("EXCLUDE_PRIVATE", "").split(",") if x.strip()}
 
 
-def is_excluded(name: str, ex: set[str], exh: set[str]) -> bool:
-    import hashlib
-    n = norm(name)
-    return n in ex or hashlib.sha256(n.encode()).hexdigest() in exh
+def is_excluded(name: str, ex: set[str]) -> bool:
+    return norm(name) in ex
 
 
 def universe() -> list[dict]:
@@ -50,20 +47,11 @@ def universe() -> list[dict]:
         if norm(c["name"]) not in seen:
             out.append(c)
             seen.add(norm(c["name"]))
-    ex, exh = excluded(), excluded_hashed()
-    return [c for c in out if not is_excluded(c["name"], ex, exh)]
+    ex = excluded() | excluded_private()
+    return [c for c in out if not is_excluded(c["name"], ex)]
 
 
-class _Blocked(set):
-    """Normalized names the radar leaves out, hashed ones included."""
-
-    def __contains__(self, n):
-        import hashlib
-        return set.__contains__(self, n) or hashlib.sha256(n.encode()).hexdigest() in HASHED
-
-
-HASHED: set[str] = set()
-BLOCKED = _Blocked()
+BLOCKED: set[str] = set()
 
 
 def collect(c: dict) -> dict:
@@ -80,7 +68,8 @@ def collect(c: dict) -> dict:
 
 def evidence_key(a: dict) -> str:
     import hashlib
-    blob = json.dumps({k: v.get("quote") for k, v in sorted(a.get("signals", {}).items())}, sort_keys=True)
+    from radar.brief import SYSTEM
+    blob = json.dumps({k: v.get("quote") for k, v in sorted(a.get("signals", {}).items())}, sort_keys=True) + SYSTEM
     return hashlib.sha256(blob.encode()).hexdigest()[:12]
 
 
@@ -91,8 +80,7 @@ def main():
     args = ap.parse_args()
 
     t0 = time.time()
-    BLOCKED.update(excluded())
-    HASHED.update(excluded_hashed())
+    BLOCKED.update(excluded() | excluded_private())
     uni = universe()
     with ThreadPoolExecutor(max_workers=12) as pool:
         accts = list(pool.map(collect, uni))
@@ -101,7 +89,7 @@ def main():
 
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     shortlist = [a for a in ranked if "post_training" in a["signals"] or "evals" in a["signals"]][: args.top]
-    # A brief is kept until the evidence behind it changes, so a weekly run only pays for new accounts.
+    # A brief is kept until the evidence behind it (or the prompt) changes, so a weekly run only pays for new accounts.
     briefs, usage = {}, old.get("brief_usage")
     for a in old.get("accounts", []):
         if a.get("brief") and not a["brief"].get("dropped") and a.get("evidence_key") == evidence_key(a):

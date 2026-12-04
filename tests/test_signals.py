@@ -84,3 +84,20 @@ def test_blocked_slug_is_never_probed(monkeypatch):
     monkeypatch.setattr(sources, "BOARDS", {"ashby": lambda s: tried.append(s)})
     sources.find_board({"name": "Open", "website": ""}, blocked={"openai"})
     assert "openai" not in tried and "open" in tried
+
+
+def test_skill_lists_and_prompt_tuning_are_not_training():
+    for title, text in [
+        ("Forward Deployed Engineer, AI", "You will fine-tune prompts and configurations for each customer."),
+        ("AI Engineer", "Experience with prompt engineering, fine-tuning, or building AI agents."),
+        ("Machine Learning Engineer", "Familiarity with reinforcement learning is a plus."),
+        ("Research Intern, AI", "Our team post-trains open-weight models."),
+    ]:
+        assert "post_training" not in signals.read_jobs([job(title, text)])["signals"], text
+    r = signals.read_jobs([job("ML Engineer", "You will fine-tune open-weight models on our support transcripts.")])
+    assert "post_training" in r["signals"]
+
+
+def test_quote_stops_at_a_section_break():
+    r = signals.read_jobs([job("Software Engineer", "Build the AI agents that review code.\n\n\nCAREERS")])
+    assert "CAREERS" not in r["signals"]["agent_product"]["quote"]

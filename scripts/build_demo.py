@@ -245,7 +245,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 
 <div class="head">
 <h1>Post-training account radar</h1>
-<p class="lead">Every week it reads the public job posts of a few hundred AI product companies, finds the ones that are staffing up to train their own models, and writes a first-call brief for each one. Every line in a brief points back to a sentence from a real job post.</p>
+<p class="lead">Every week it reads the public job posts of a few hundred AI product companies, finds the ones that are staffing up to train their own models, and writes a first-call brief for each one. Every brief cites the job-post sentences it relies on, and code checks those citations and its numbers before it is shown.</p>
 </div>
 
 <section class="radar" aria-labelledby="radar-h">
@@ -267,8 +267,8 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <div class="layout">
 <div class="content">
   <h2 id="why">Why job posts</h2>
-  <p class="point">A company that decides to post-train its own models has to hire for it first, and the job post says so in plain words: the reward models, the RL environments, the evals it already runs, the open-weight model it serves. That post shows up weeks before any announcement, and it names the team and the person the role reports to.</p>
-  <p class="point">The radar scores five signals. Hiring to post-train counts most (40 points), then owning evals (20), shipping an agent (15), running open-weight models (15) and collecting expert or user feedback (10). Recent post-training checkpoints on Hugging Face add 10. Training, eval and model words only count in AI and ML roles, and posts older than 120 days are ignored.</p>
+  <p class="point">A company that decides to post-train its own models has to hire for it first, and the job post says so in plain words: the reward models, the RL environments, the evals it already runs, and often the open-weight model it serves. That post shows up weeks before any announcement, and it often names the team the role sits in.</p>
+  <p class="point">The radar scores five signals. Hiring to post-train counts most (40 points), then owning evals (20), shipping an agent (15), running open-weight models (15), and collecting expert or user feedback (10). Recent post-training checkpoints on Hugging Face add 10. Training, eval, and model words only count in AI and ML roles, a training word inside a list of nice-to-have skills does not count, and posts older than 120 days are ignored.</p>
 
   <h2 id="timeline">When the training roles went up</h2>
   <div class="tlwrap">__TIMELINE__</div>
@@ -282,7 +282,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
     <div><b>__STRONG__ / __POSSIBLE__ / __WEAK__</b><span>strong, possible and weak fit among the briefs shown</span></div>
   </div>
   <div class="rule" style="margin-top:16px">
-    <div><h3>What code checks</h3><ul><li>Every cited evidence id exists for that company.</li><li>Every number in the brief appears in its input.</li><li>Each field stays inside its word limit.</li></ul></div>
+    <div><h3>What code checks</h3><ul><li>Every cited evidence id exists for that company.</li><li>Every number written in digits appears in its input.</li><li>Each field stays inside its word limit.</li></ul></div>
     <div><h3>What happens on a failure</h3><p>The brief is dropped, not repaired. The company keeps its score and quotes, and the next run tries again.</p></div>
   </div>
 
@@ -292,7 +292,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#radar-h">Accounts</a><a href="#why">Why job posts</a><a href="#timeline">When the roles went up</a><a href="#checks">How a brief is checked</a><a href="#cost">What a run costs</a></nav>
-  <div><h3>Data</h3><p>All public, nothing synthetic. Companies come from the YC company directory (AI-tagged, 20 to 1,500 people) plus a hand-picked list of AI product companies. Job posts come from the public Ashby, Greenhouse and Lever job board APIs; checkpoints from the Hugging Face API. Model labs, labeling vendors and developer tools are left out. Briefs are written by Claude from the quoted posts only.</p></div>
+  <div><h3>Data</h3><p>All public, nothing synthetic. Companies come from the YC company directory (AI-tagged, 20 to 1,500 people) plus a hand-picked list of AI product companies. Job posts come from the public Ashby, Greenhouse, and Lever job board APIs; checkpoints from the Hugging Face API. Model labs, companies that already train their own models, data vendors, and developer infrastructure are left out. Briefs are written by Claude from the quoted posts only.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. The brief step needs an Anthropic API key; the rest needs no key.</p><pre>pip install -r requirements.txt
 python -m radar.run --no-brief
 python scripts/build_demo.py</pre></div>
