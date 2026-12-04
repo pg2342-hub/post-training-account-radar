@@ -1,0 +1,58 @@
+name: radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: "Run the Claude brief step"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays 13:00 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Collect, score and (on schedule or when asked) brief
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.brief }}" = "true" ]; then
+            python -m radar.run
+          else
+            python -m radar.run --no-brief
+          fi
+      - run: python scripts/build_demo.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-${{ github.run_id }}
+          path: data/raw
+          retention-days: 14
+      - name: Commit results and publish the page
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data/radar.json docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar run $(date -u +%F)"
+          git push origin HEAD:main
+          git fetch origin gh-pages || true
+          if git rev-parse -q --verify origin/gh-pages >/dev/null; then
+            c=$(git commit-tree "$(git rev-parse HEAD:docs)" -p origin/gh-pages -m "Publish the demo page")
+          else
+            c=$(git commit-tree "$(git rev-parse HEAD:docs)" -m "Publish the demo page")
+          fi
+          git push origin "$c:refs/heads/gh-pages"

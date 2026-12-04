@@ -1,0 +1,4 @@
+# sha256 of normalized names kept off the radar without listing them
+d3a053245104ec4413990eda0b9d524a7e2d7220ddcac4bc3c5f42262581f04a
+41ef29df4a53ab2d8b1df87cb04fc67b6be08347a3cdaa90bafee814abe02e6f
+441d9150f7c5c4dc12ecfde704affb652655b82b97116cd1489acd1ff07da312

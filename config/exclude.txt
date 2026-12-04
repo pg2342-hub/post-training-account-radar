@@ -1,0 +1,41 @@
+# Already Trajectory customers (named on its own careers page or site)
+harvey
+rogo
+decagon
+clay
+nvidia
+trajectory
+# Continual-learning or post-training platforms (competitors, not customers)
+applied compute
+thinking machines
+prime intellect
+openpipe
+predibase
+together ai
+fireworks ai
+# Frontier labs and model providers (partners, not customers)
+openai
+anthropic
+google
+deepmind
+meta
+mistral
+cohere
+xai
+ai21
+reka
+poolside
+magic
+# Already post-train their own models in-house
+cognition
+windsurf
+cursor
+anysphere
+# Data labeling and model-training services
+scale ai
+labelbox
+snorkel
+invisible
+turing
+handshake
+micro1
