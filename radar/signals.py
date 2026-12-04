@@ -66,7 +66,8 @@ _SENT = re.compile(r"(?<=[.!?])\s+|\s+-\s+|\s*•\s*")
 
 def _sentence_with(text: str, start: int, end: int) -> str:
     """The sentence (or bullet) around a match, trimmed to 240 characters around it."""
-    left = max(text.rfind(". ", 0, start), text.rfind(" - ", 0, start), text.rfind("•", 0, start), text.rfind("\n\n", 0, start) + 1)
+    nl = text.rfind("\n\n", 0, start)
+    left = max(text.rfind(". ", 0, start), text.rfind(" - ", 0, start), text.rfind("•", 0, start), nl + 1 if nl != -1 else -1)
     right_candidates = [i for i in (text.find(". ", end), text.find(" - ", end), text.find("•", end), text.find("\n\n", end)) if i != -1]
     right = min(right_candidates) if right_candidates else len(text)
     s = text[left + 1 if left >= 0 else 0: right + 1].strip(" .-•")

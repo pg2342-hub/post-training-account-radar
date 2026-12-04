@@ -101,3 +101,8 @@ def test_skill_lists_and_prompt_tuning_are_not_training():
 def test_quote_stops_at_a_section_break():
     r = signals.read_jobs([job("Software Engineer", "Build the AI agents that review code.\n\n\nCAREERS")])
     assert "CAREERS" not in r["signals"]["agent_product"]["quote"]
+
+
+def test_quote_keeps_its_first_letter():
+    r = signals.read_jobs([job("Member of Product Staff, Post-Training", "Train models.")])
+    assert r["signals"]["post_training"]["quote"].startswith("Member")
