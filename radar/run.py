@@ -98,7 +98,7 @@ def main():
     if not args.no_brief and todo:
         from radar.brief import run_batch
         res = run_batch(todo)
-        usage = res.pop("_usage")
+        usage = {**res.pop("_usage"), "briefs_written": len(todo), "run_date": time.strftime("%Y-%m-%d")}
         briefs.update(res)
 
     for a in ranked:

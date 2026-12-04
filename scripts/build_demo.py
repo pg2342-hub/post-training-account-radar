@@ -95,15 +95,18 @@ def main():
     fits = {f: sum(1 for a in briefed if a["brief"]["fit"] == f) for f in ("strong", "possible", "weak")}
     dropped = [a for a in accts if a["brief"] and a["brief"].get("dropped")]
     cost = u.get("cost_usd")
-    per = (cost / max(1, len(briefed) + len(dropped))) if cost is not None else None
+    written = u.get("briefs_written", len(briefed) + len(dropped))
+    per = (cost / max(1, written)) if cost is not None else None
     run_date = dt.date.fromisoformat(d["generated"]).strftime("%B %-d, %Y")
 
     cost_html = ""
     if cost is not None:
-        cost_html = (f'<p class="point">The last brief run wrote {len(briefed) + len(dropped)} briefs in one Message Batch for '
+        reused = len(briefed) + len(dropped) - written
+        cost_html = (f'<p class="point">The last brief run wrote {written} briefs in one Message Batch for '
                      f'<b>${cost:.2f}</b> in total, about ${per:.3f} per account ({u.get("input", 0):,} input and '
                      f'{u.get("output", 0):,} output tokens, {u.get("cache_read", 0):,} read from the prompt cache). '
-                     "A weekly run only pays for accounts whose evidence changed; every other brief is reused as is.</p>")
+                     + (f"The other {reused} briefs on this page were reused, because their evidence had not changed. " if reused > 0 else "")
+                     + "A weekly run only pays for accounts whose evidence changed.</p>")
     else:
         cost_html = '<p class="point">No brief run yet in this data.</p>'
 
