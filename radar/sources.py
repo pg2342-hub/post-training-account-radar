@@ -133,17 +133,29 @@ BOARDS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever}
 
 
 def _board_matches(company: dict, jobs: list[dict]) -> bool:
-    """Guard against a guessed slug landing on a different company's board."""
+    """Guard against a guessed slug landing on a different company's board.
+
+    The board must name the company as a whole word, or carry its web domain. A short or common
+    name ("Open") must match its domain, because the word alone shows up on any board.
+    """
     if not jobs:
         return False
     name = company["name"].lower()
     host = re.sub(r"^https?://(www\.)?", "", company.get("website") or "").split("/")[0].lower()
-    blob = " ".join(j["text"][:4000].lower() for j in jobs[:15])
-    return name in blob or (host and host.split(".")[0] in blob)
+    blob = " ".join(f"{j['url']} {j['text'][:4000]}".lower() for j in jobs[:15])
+    if host and host in blob:
+        return True
+    if len(re.sub(r"[^a-z0-9]", "", name)) < 6:
+        return False
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(name)}(?![a-z0-9])", blob))
 
 
-def find_board(company: dict) -> dict | None:
-    """Try each board with each slug variant; keep the first board that is about this company."""
+def find_board(company: dict, blocked: set[str] = frozenset()) -> dict | None:
+    """Try each board with each slug variant; keep the first board that is about this company.
+
+    `blocked` holds normalized names the radar leaves out, so a guessed slug such as "openai"
+    can never pull another company's board in.
+    """
     key = re.sub(r"[^a-z0-9]", "", company["name"].lower())
 
     def probe():
@@ -151,13 +163,15 @@ def find_board(company: dict) -> dict | None:
             jobs = BOARDS[company["ats"]](company["ats_slug"])
             return {"ats": company["ats"], "slug": company["ats_slug"], "jobs": jobs or []} if jobs is not None else None
         for s in _slug_variants(company["name"], company.get("slug", "")):
+            if re.sub(r"[^a-z0-9]", "", s) in blocked:
+                continue
             for ats, fn in BOARDS.items():
                 jobs = fn(s)
                 if jobs is not None and _board_matches(company, jobs):
                     return {"ats": ats, "slug": s, "jobs": jobs}
         return None
 
-    return _cached(f"board_{key}", probe)
+    return _cached(f"board_v2_{key}", probe)
 
 
 # ---------- Hugging Face ----------

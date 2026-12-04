@@ -29,7 +29,7 @@ def test_newest_posting_wins():
     r = signals.read_jobs([
         job("ML Engineer", "Fine-tuning models for search.", url="old", posted="2026-08-01"),
         job("ML Engineer", "Fine-tuning models for agents.", url="new", posted="2026-11-01"),
-    ])
+    ], today="2026-11-20")
     assert r["signals"]["post_training"]["url"] == "new"
 
 
@@ -50,3 +50,37 @@ def test_check_rejects_invented_number_and_unknown_id():
          "first_question": "q?", "evidence_ids": ["funding"]}
     probs = check(b, p, ids)
     assert any("40" in x for x in probs) and any("unknown evidence" in x for x in probs)
+
+
+def test_old_postings_are_ignored():
+    r = signals.read_jobs([job("ML Engineer", "Fine-tuning models for agents.", posted="2025-11-06")], today="2026-12-04")
+    assert r["signals"] == {} and r["open_roles"] == 0
+
+
+def test_agent_and_feedback_words_skip_sales_roles():
+    r = signals.read_jobs([job("Account Executive", "Sell our AI agents. Customer feedback loops drive our roadmap.")])
+    assert r["signals"] == {}
+    r = signals.read_jobs([job("Product Engineer", "Build the AI agents. Customer feedback loops drive our roadmap.")])
+    assert {"agent_product", "feedback_loop"} <= set(r["signals"])
+
+
+def test_hard_to_trace_is_not_an_agent_signal():
+    r = signals.read_jobs([job("Software Engineer", "Debug hard-to-trace issues and plan vehicle trajectory.")])
+    assert "agent_product" not in r["signals"]
+
+
+def test_short_name_needs_its_domain():
+    from radar.sources import _board_matches
+    other = [{"title": "Researcher", "url": "https://jobs.ashbyhq.com/bigco/1", "text": "Open roles at BigCo."}]
+    assert not _board_matches({"name": "Open", "website": "https://open.cx"}, other)
+    own = [{"title": "AE", "url": "https://jobs.ashbyhq.com/open/1", "text": "Join us at open.cx."}]
+    assert _board_matches({"name": "Open", "website": "https://open.cx"}, own)
+
+
+def test_blocked_slug_is_never_probed(monkeypatch):
+    from radar import sources
+    tried = []
+    monkeypatch.setattr(sources, "_cached", lambda name, fn: fn())
+    monkeypatch.setattr(sources, "BOARDS", {"ashby": lambda s: tried.append(s)})
+    sources.find_board({"name": "Open", "website": ""}, blocked={"openai"})
+    assert "openai" not in tried and "open" in tried

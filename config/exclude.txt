@@ -39,3 +39,21 @@ invisible
 turing
 handshake
 micro1
+# RL environment and training-data vendors (they sell to model builders; not buyers of this)
+hud
+afterquery
+mundo ai
+sieve
+# Developer infrastructure, not an agent product with its own users
+lancedb
+litellm
+mastra
+airbyte
+roboflow
+# No agent product in what the posts describe
+may mobility
+checkr
+blissway
+promise
+parallel bio
+spellbrush

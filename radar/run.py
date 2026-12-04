@@ -54,8 +54,20 @@ def universe() -> list[dict]:
     return [c for c in out if not is_excluded(c["name"], ex, exh)]
 
 
+class _Blocked(set):
+    """Normalized names the radar leaves out, hashed ones included."""
+
+    def __contains__(self, n):
+        import hashlib
+        return set.__contains__(self, n) or hashlib.sha256(n.encode()).hexdigest() in HASHED
+
+
+HASHED: set[str] = set()
+BLOCKED = _Blocked()
+
+
 def collect(c: dict) -> dict:
-    board = sources.find_board(c)
+    board = sources.find_board(c, BLOCKED)
     if not board:
         return {**c, "board": None}
     read = signals.read_jobs(board["jobs"])
@@ -66,6 +78,12 @@ def collect(c: dict) -> dict:
             "score": signals.score(read, hf)}
 
 
+def evidence_key(a: dict) -> str:
+    import hashlib
+    blob = json.dumps({k: v.get("quote") for k, v in sorted(a.get("signals", {}).items())}, sort_keys=True)
+    return hashlib.sha256(blob.encode()).hexdigest()[:12]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-brief", action="store_true")
@@ -73,26 +91,31 @@ def main():
     args = ap.parse_args()
 
     t0 = time.time()
+    BLOCKED.update(excluded())
+    HASHED.update(excluded_hashed())
     uni = universe()
     with ThreadPoolExecutor(max_workers=12) as pool:
         accts = list(pool.map(collect, uni))
     with_board = [a for a in accts if a.get("board")]
     ranked = sorted((a for a in with_board if a.get("score", 0) > 0), key=lambda a: (-a["score"], a["name"]))
 
-    briefs, usage = {}, None
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     shortlist = [a for a in ranked if "post_training" in a["signals"] or "evals" in a["signals"]][: args.top]
-    if not args.no_brief and shortlist:
+    # A brief is kept until the evidence behind it changes, so a weekly run only pays for new accounts.
+    briefs, usage = {}, old.get("brief_usage")
+    for a in old.get("accounts", []):
+        if a.get("brief") and not a["brief"].get("dropped") and a.get("evidence_key") == evidence_key(a):
+            briefs[a["name"]] = a["brief"]
+    todo = [a for a in shortlist if a["name"] not in briefs]
+    if not args.no_brief and todo:
         from radar.brief import run_batch
-        res = run_batch(shortlist)
+        res = run_batch(todo)
         usage = res.pop("_usage")
-        briefs = res
-    elif old:
-        briefs = {a["name"]: a["brief"] for a in old.get("accounts", []) if a.get("brief")}
-        usage = old.get("brief_usage")
+        briefs.update(res)
 
     for a in ranked:
-        a["brief"] = briefs.get(a["name"])
+        a["evidence_key"] = evidence_key(a)
+        a["brief"] = briefs.get(a["name"]) if a in shortlist else None
     result = {
         "generated": time.strftime("%Y-%m-%d"),
         "counts": {

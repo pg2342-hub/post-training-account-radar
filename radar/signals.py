@@ -25,7 +25,7 @@ SIGNALS = {
     "agent_product": {
         "label": "Ships an agent",
         "weight": 15,
-        "pattern": r"\bagent(?:s|ic)?\b|agent harness|tool[- ]use|tool calling|multi[- ]step|trajector(?:y|ies)\b|\btraces?\b",
+        "pattern": r"\bAI agents?\b|\bagentic\b|agent harness|\b(?:support|voice|coding|sales|research|data|customer[- ]facing) agents?\b|tool[- ]use|tool calling|multi[- ]step (?:agent|reasoning|workflow|task)s?|agent (?:traces|trajectories)",
     },
     # They run or plan to run open-weight models, which is what gets post-trained.
     "open_models": {
@@ -44,6 +44,12 @@ SIGNALS = {
 ML_ROLE = re.compile(
     r"machine learning|\bML\b|\bAI\b|research|applied scien|model|LLM|post[- ]?train|reinforcement|eval", re.I
 )
+# Agent and feedback words count in any building role (engineering, product, research, data, design),
+# not in sales, success, recruiting or marketing posts that describe the product to buyers.
+BUILD_ROLE = re.compile(r"engineer|developer|product|research|scien|\bML\b|\bAI\b|data|architect|design|founding|technical", re.I)
+NOT_BUILD = re.compile(r"account (?:exec|manag)|sales|success|recruit|marketing|business development|\bSDR\b|\bBDR\b|partnership|support specialist", re.I)
+
+MAX_AGE_DAYS = 120
 
 _SENT = re.compile(r"(?<=[.!?])\s+|\s+-\s+|\s*•\s*")
 
@@ -61,19 +67,35 @@ def _sentence_with(text: str, start: int, end: int) -> str:
     return s
 
 
-def read_jobs(jobs: list[dict]) -> dict:
+def _recent(posted: str, today: str | None) -> bool:
+    """Postings with no date are kept; dated ones must be under MAX_AGE_DAYS old."""
+    if not posted:
+        return True
+    import datetime as dt
+    t = dt.date.fromisoformat(today) if today else dt.date.today()
+    try:
+        return (t - dt.date.fromisoformat(posted[:10])).days <= MAX_AGE_DAYS
+    except ValueError:
+        return True
+
+
+def read_jobs(jobs: list[dict], today: str | None = None) -> dict:
     """Signals found across a company's open roles, with one quoted sentence per signal."""
     found: dict[str, dict] = {}
     ml_roles = []
+    jobs = [j for j in jobs if _recent(j.get("posted", ""), today)]
     for j in jobs:
         text = f"{j['title']}. {j['text']}"
         is_ml = bool(ML_ROLE.search(j["title"]))
+        is_build = is_ml or (bool(BUILD_ROLE.search(j["title"])) and not NOT_BUILD.search(j["title"]))
         if is_ml:
             ml_roles.append({"title": j["title"], "url": j["url"], "posted": j.get("posted", "")})
         for key, spec in SIGNALS.items():
-            # Agent and feedback words count anywhere; training and eval words only in AI/ML roles,
-            # so a sales posting that says "evaluate" does not count as owning evals.
+            # Training, eval and model words count only in AI/ML roles, so a sales posting that says
+            # "evaluate" does not count as owning evals; agent and feedback words count in any building role.
             if key in ("post_training", "evals", "open_models") and not is_ml:
+                continue
+            if not is_build:
                 continue
             m = re.search(spec["pattern"], text, re.I)
             if not m:
